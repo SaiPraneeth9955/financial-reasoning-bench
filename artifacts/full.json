@@ -1,0 +1,6304 @@
+{
+  "manifest": "manifest.json",
+  "cases": [
+    "GPN/2014/page_92.pdf-2",
+    "DRE/2005/page_30.pdf-1",
+    "MRO/2004/page_46.pdf-3",
+    "D/2002/page_87.pdf-3",
+    "ALXN/2016/page_153.pdf-1",
+    "PPG/2008/page_52.pdf-1",
+    "PNC/2012/page_65.pdf-4",
+    "GS/2018/page_69.pdf-4"
+  ],
+  "results": [
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_0",
+        "text_1",
+        "text_2",
+        "text_3",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_0",
+            "text_1",
+            "text_2",
+            "text_3",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "766801",
+            "citations": [
+              "cell_1_1: number of securities to be issued upon exercise of outstanding options warrants and rights ( a ) = 766801"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 719,
+            "eval_count": 66,
+            "total_duration": 8706218900,
+            "load_duration": 5772361700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 8.79518,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 719,
+      "output_tokens": 66,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 145,
+      "gpu_after_mib": 2501,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "766801",
+            "citations": [
+              "cell_1_1: number of securities to be issued upon exercise of outstanding options warrants and rights ( a ) = 766801"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 724,
+            "eval_count": 66,
+            "total_duration": 2741173500,
+            "load_duration": 7228400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 2.7433,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 724,
+      "output_tokens": 66,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2501,
+      "gpu_after_mib": 2505,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "cell_1_1",
+                  "cell_2_1"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "cell_3_1"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 797,
+            "eval_count": 84,
+            "total_duration": 2908241500,
+            "load_duration": 7062200,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.91023,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 797,
+      "output_tokens": 84,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2505,
+      "gpu_after_mib": 2507,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": "0.26264963%",
+      "unit": "ratio",
+      "citations": [
+        "table_1",
+        "table_2",
+        "table_3"
+      ],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_4",
+        "text_0",
+        "text_3",
+        "text_7"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_4",
+            "text_0",
+            "text_3",
+            "text_7"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "cell_1_1",
+                  "cell_2_1"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "cell_3_1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 807,
+            "eval_count": 84,
+            "total_duration": 3058769900,
+            "load_duration": 7821400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "add",
+          "input": [
+            "cell_1_1",
+            "cell_2_1"
+          ],
+          "status": "ok",
+          "output": "768815",
+          "unit": "number"
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "#0",
+            "cell_3_1"
+          ],
+          "status": "ok",
+          "output": "0.26264963%",
+          "unit": "ratio"
+        }
+      ],
+      "latency_s": 4.44284,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": 807,
+      "output_tokens": 84,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2507,
+      "gpu_after_mib": 2507,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 0.3333333333333333,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 2
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_2",
+              "table_1",
+              "table_2",
+              "table_3"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 729,
+            "eval_count": 63,
+            "total_duration": 2450536100,
+            "load_duration": 7740800,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_1",
+                  "cell_1_2",
+                  "cell_1_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_1",
+                  "cell_2_2",
+                  "cell_2_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_1",
+                  "cell_3_2",
+                  "cell_3_3"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 851,
+            "eval_count": 175,
+            "total_duration": 5906352800,
+            "load_duration": 8452200,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "table_1",
+            "cell_1_1",
+            "cell_1_2",
+            "cell_1_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 8.36102,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "input_tokens": 1580,
+      "output_tokens": 238,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2507,
+      "gpu_after_mib": 2507,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_2",
+              "table_1",
+              "table_2",
+              "table_3"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 729,
+            "eval_count": 61,
+            "total_duration": 2250206700,
+            "load_duration": 6386500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_1",
+                  "cell_1_2",
+                  "cell_1_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_1",
+                  "cell_2_2",
+                  "cell_2_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_1",
+                  "cell_3_2",
+                  "cell_3_3"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 851,
+            "eval_count": 175,
+            "total_duration": 5877284000,
+            "load_duration": 6241700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "table_1",
+            "cell_1_1",
+            "cell_1_2",
+            "cell_1_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "verifier",
+          "action": "request_repair",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_2"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_2"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_2"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 866,
+            "eval_count": 127,
+            "total_duration": 4468260100,
+            "load_duration": 7807500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "table_1",
+            "cell_1_2"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 12.60251,
+      "model_calls": 3,
+      "tool_calls": 2,
+      "input_tokens": 2446,
+      "output_tokens": 363,
+      "retries": 1,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2507,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "table_2",
+        "text_3",
+        "text_8",
+        "text_7",
+        "text_12",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_6",
+            "table_2",
+            "text_3",
+            "text_8",
+            "text_7",
+            "text_12",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "172.9%",
+            "citations": [
+              "text_1",
+              "text_2"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 471,
+            "eval_count": 43,
+            "total_duration": 1822043400,
+            "load_duration": 6795800,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 1.82417,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 471,
+      "output_tokens": 43,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "table_2",
+        "text_3",
+        "text_8",
+        "text_7",
+        "text_12",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_6",
+            "table_2",
+            "text_3",
+            "text_8",
+            "text_7",
+            "text_12",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_1@literal",
+                  "text_1@literal"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 544,
+            "eval_count": 54,
+            "total_duration": 1935229600,
+            "load_duration": 6273900,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_1@literal",
+            "text_1@literal"
+          ],
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        }
+      ],
+      "latency_s": 1.93815,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 544,
+      "output_tokens": 54,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": "0.04992511%",
+      "unit": "ratio",
+      "citations": [
+        "text_1"
+      ],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "text_3",
+        "table_2",
+        "text_8",
+        "text_7",
+        "table_4",
+        "text_12"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_1",
+            "text_6",
+            "text_3",
+            "table_2",
+            "text_8",
+            "text_7",
+            "table_4",
+            "text_12"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_1@2004",
+                  "text_1@2003"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 561,
+            "eval_count": 60,
+            "total_duration": 2572550900,
+            "load_duration": 9993000,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_1@2004",
+            "text_1@2003"
+          ],
+          "status": "ok",
+          "output": "0.04992511%",
+          "unit": "ratio"
+        }
+      ],
+      "latency_s": 3.84,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 561,
+      "output_tokens": 60,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "table_2",
+        "text_3",
+        "text_8",
+        "text_7",
+        "text_12",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_6",
+            "table_2",
+            "text_3",
+            "text_8",
+            "text_7",
+            "text_12",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "table_2"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 476,
+            "eval_count": 51,
+            "total_duration": 2002603300,
+            "load_duration": 7997700,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.00493,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 476,
+      "output_tokens": 51,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "table_2",
+        "text_3",
+        "text_8",
+        "text_7",
+        "text_12",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_6",
+            "table_2",
+            "text_3",
+            "text_8",
+            "text_7",
+            "text_12",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "table_2"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 476,
+            "eval_count": 51,
+            "total_duration": 1895579000,
+            "load_duration": 7373300,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.89805,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 476,
+      "output_tokens": 51,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": "10202 / 15752 = 64.78%",
+      "unit": null,
+      "citations": [
+        "table_4"
+      ],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "table_4",
+        "text_0",
+        "text_1",
+        "text_2",
+        "text_3"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "table_4",
+            "text_0",
+            "text_1",
+            "text_2",
+            "text_3"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "10202 / 15752 = 64.78%",
+            "citations": [
+              "table_4"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 516,
+            "eval_count": 51,
+            "total_duration": 2303085300,
+            "load_duration": 5932100,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.305,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 516,
+      "output_tokens": 51,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": 0.0,
+      "citation_valid": true,
+      "unsupported": true,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "text_15",
+        "text_1",
+        "table_5",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "text_15",
+            "text_1",
+            "table_5",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "multiply",
+                "args": [
+                  "cell_5_1",
+                  "cell_5_2"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "cell_5_2"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 724,
+            "eval_count": 84,
+            "total_duration": 3462679500,
+            "load_duration": 6301100,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 3.465,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 724,
+      "output_tokens": 84,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "table_5",
+        "text_19",
+        "text_1",
+        "text_15",
+        "text_16"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "table_5",
+            "text_19",
+            "text_1",
+            "text_15",
+            "text_16"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "multiply",
+                "args": [
+                  "cell_5_1",
+                  "cell_5_2"
+                ]
+              },
+              {
+                "operation": "divide",
+                "args": [
+                  "cell_5_1",
+                  "cell_5_2"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 711,
+            "eval_count": 87,
+            "total_duration": 3206687900,
+            "load_duration": 5699700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "multiply",
+          "input": [
+            "cell_5_1",
+            "cell_5_2"
+          ],
+          "status": "ok",
+          "output": "1723732.78",
+          "unit": "USD"
+        },
+        {
+          "role": "executor",
+          "action": "divide",
+          "input": [
+            "cell_5_1",
+            "cell_5_2"
+          ],
+          "status": "failed",
+          "error": "Incompatible division units"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Incompatible division units"
+        }
+      ],
+      "latency_s": 5.72944,
+      "model_calls": 1,
+      "tool_calls": 2,
+      "input_tokens": 711,
+      "output_tokens": 87,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "text_15",
+        "text_1",
+        "table_5",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "text_15",
+            "text_1",
+            "table_5",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 656,
+            "eval_count": 45,
+            "total_duration": 1840113700,
+            "load_duration": 6357400,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.84244,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 656,
+      "output_tokens": 45,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "text_15",
+        "text_1",
+        "table_5",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "text_15",
+            "text_1",
+            "table_5",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 656,
+            "eval_count": 45,
+            "total_duration": 1651196400,
+            "load_duration": 7042100,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.65345,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 656,
+      "output_tokens": 45,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": "45686 * 37.73",
+      "unit": null,
+      "citations": [
+        "table_5"
+      ],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "table_4",
+        "table_5",
+        "text_0",
+        "text_1",
+        "text_2"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "table_4",
+            "table_5",
+            "text_0",
+            "text_1",
+            "text_2"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "45686 * 37.73",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 688,
+            "eval_count": 44,
+            "total_duration": 1848751900,
+            "load_duration": 6411700,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.85048,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 688,
+      "output_tokens": 44,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": "45686 * 37.73",
+      "unit": null,
+      "citations": [
+        "table_5"
+      ],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "text_15",
+        "text_1",
+        "table_5",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "text_15",
+            "text_1",
+            "table_5",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "45686 * 37.73",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 651,
+            "eval_count": 44,
+            "total_duration": 1676948300,
+            "load_duration": 7871000,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.6795,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 651,
+      "output_tokens": 44,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": "12%",
+      "unit": "ratio",
+      "citations": [
+        "text_23"
+      ],
+      "retrieved": [
+        "text_23",
+        "text_3",
+        "text_8",
+        "text_20",
+        "text_4",
+        "text_22",
+        "text_24",
+        "text_14"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_23",
+            "text_3",
+            "text_8",
+            "text_20",
+            "text_4",
+            "text_22",
+            "text_24",
+            "text_14"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_23@84",
+                  "text_23@75"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 766,
+            "eval_count": 58,
+            "total_duration": 2590663000,
+            "load_duration": 6264100,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      ],
+      "latency_s": 3.60177,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 766,
+      "output_tokens": 58,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": true,
+      "numerical_correct": true,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": "12%",
+      "unit": "ratio",
+      "citations": [
+        "text_23"
+      ],
+      "retrieved": [
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_3",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_3",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_23"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 584,
+            "eval_count": 46,
+            "total_duration": 1999619000,
+            "load_duration": 7852000,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_23@84",
+                  "text_23@75"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 692,
+            "eval_count": 58,
+            "total_duration": 2041693200,
+            "load_duration": 7450600,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      ],
+      "latency_s": 4.04615,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "input_tokens": 1276,
+      "output_tokens": 104,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": true,
+      "numerical_correct": true,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": "12%",
+      "unit": "ratio",
+      "citations": [
+        "text_23"
+      ],
+      "retrieved": [
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_3",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_3",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_23"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 584,
+            "eval_count": 46,
+            "total_duration": 1799870000,
+            "load_duration": 6640700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_23@84",
+                  "text_23@75"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 692,
+            "eval_count": 58,
+            "total_duration": 2028384100,
+            "load_duration": 6288200,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        },
+        {
+          "role": "verifier",
+          "action": "fraction_replay",
+          "status": "ok"
+        }
+      ],
+      "latency_s": 3.83334,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "input_tokens": 1276,
+      "output_tokens": 104,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": true,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": true,
+      "numerical_correct": true,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "table_4",
+        "table_5",
+        "table_6",
+        "table_7",
+        "table_8"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "table_4",
+            "table_5",
+            "table_6",
+            "table_7",
+            "table_8"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "failed",
+          "metrics": {
+            "prompt_eval_count": 422,
+            "eval_count": 191,
+            "total_duration": 6227670200,
+            "load_duration": 6532000,
+            "done_reason": "stop"
+          },
+          "error": "invalid structured output"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Invalid string or operation"
+        }
+      ],
+      "latency_s": 6.22926,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 422,
+      "output_tokens": 191,
+      "retries": 0,
+      "schema_valid": false,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 0.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_3",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_3",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "failed",
+          "metrics": {
+            "prompt_eval_count": 579,
+            "eval_count": 195,
+            "total_duration": 6395727200,
+            "load_duration": 6761000,
+            "done_reason": "stop"
+          },
+          "error": "invalid structured output"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Invalid string or operation"
+        }
+      ],
+      "latency_s": 6.39863,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 579,
+      "output_tokens": 195,
+      "retries": 0,
+      "schema_valid": false,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": "12%",
+      "unit": "ratio",
+      "citations": [
+        "text_23"
+      ],
+      "retrieved": [
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_3",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_3",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_23@84",
+                  "text_23@75"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 652,
+            "eval_count": 58,
+            "total_duration": 2093896600,
+            "load_duration": 5738500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      ],
+      "latency_s": 2.0962,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 652,
+      "output_tokens": 58,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2523,
+      "correct": true,
+      "numerical_correct": true,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_sum",
+                "args": [
+                  "cell_1_3",
+                  "cell_2_3",
+                  "cell_3_3"
+                ]
+              },
+              {
+                "operation": "multiply",
+                "args": [
+                  "result",
+                  "1000"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 795,
+            "eval_count": 81,
+            "total_duration": 6392373000,
+            "load_duration": 4654006400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_sum",
+          "input": [
+            "cell_1_3",
+            "cell_2_3",
+            "cell_3_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 6.39475,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 795,
+      "output_tokens": 81,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2523,
+      "gpu_after_mib": 2255,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_6",
+        "table_2",
+        "text_3",
+        "text_8",
+        "text_7",
+        "text_12",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_6",
+            "table_2",
+            "text_3",
+            "text_8",
+            "text_7",
+            "text_12",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "cell_2_1@literal",
+                  "cell_2_2@literal"
+                ]
+              },
+              {
+                "operation": "divide",
+                "args": [
+                  "#0",
+                  "cell_2_2@literal"
+                ]
+              },
+              {
+                "operation": "multiply",
+                "args": [
+                  "#",
+                  "100"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 542,
+            "eval_count": 101,
+            "total_duration": 1523555800,
+            "load_duration": 5974600,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "add",
+          "input": [
+            "cell_2_1@literal",
+            "cell_2_2@literal"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      ],
+      "latency_s": 1.52619,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 542,
+      "output_tokens": 101,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2255,
+      "gpu_after_mib": 2255,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_18",
+        "text_13",
+        "text_15",
+        "text_1",
+        "table_5",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_18",
+            "text_13",
+            "text_15",
+            "text_1",
+            "table_5",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "cell_1_2"
+                ]
+              },
+              {
+                "operation": "multiply",
+                "args": [
+                  "#0",
+                  "cell_5_1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 722,
+            "eval_count": 71,
+            "total_duration": 1283175100,
+            "load_duration": 5960400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "cell_1_2"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 1.28556,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 722,
+      "output_tokens": 71,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2255,
+      "gpu_after_mib": 2257,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_3",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_3",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "subtract",
+                "args": [
+                  "text_23@literal",
+                  "text_23@literal"
+                ]
+              },
+              {
+                "operation": "divide",
+                "args": [
+                  "#0",
+                  "text_23@literal"
+                ]
+              },
+              {
+                "operation": "multiply",
+                "args": [
+                  "#",
+                  "100"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 650,
+            "eval_count": 99,
+            "total_duration": 1529063000,
+            "load_duration": 5711700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "subtract",
+          "input": [
+            "text_23@literal",
+            "text_23@literal"
+          ],
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        }
+      ],
+      "latency_s": 1.53145,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 650,
+      "output_tokens": 99,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2257,
+      "gpu_after_mib": 2263,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_18",
+        "text_29",
+        "text_16",
+        "text_24",
+        "text_3",
+        "text_11",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_19",
+            "text_18",
+            "text_29",
+            "text_16",
+            "text_24",
+            "text_3",
+            "text_11",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_19",
+              "text_29",
+              "text_16",
+              "text_15"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 462,
+            "eval_count": 67,
+            "total_duration": 8027979900,
+            "load_duration": 5282989100,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 8.06558,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 462,
+      "output_tokens": 67,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 145,
+      "gpu_after_mib": 2501,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_18",
+        "text_29",
+        "text_16",
+        "text_24",
+        "text_3",
+        "text_11",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_19",
+            "text_18",
+            "text_29",
+            "text_16",
+            "text_24",
+            "text_3",
+            "text_11",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_19",
+              "text_29",
+              "text_16",
+              "text_15"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 462,
+            "eval_count": 67,
+            "total_duration": 2347171100,
+            "load_duration": 7925300,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.3492,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 462,
+      "output_tokens": 67,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2501,
+      "gpu_after_mib": 2501,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_0",
+        "text_1",
+        "text_2",
+        "text_3",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_0",
+            "text_1",
+            "text_2",
+            "text_3",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "2014 = 150",
+            "citations": [
+              "cell_1_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 403,
+            "eval_count": 43,
+            "total_duration": 1752967300,
+            "load_duration": 6824300,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 1.75521,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 403,
+      "output_tokens": 43,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2501,
+      "gpu_after_mib": 2501,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.6,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_18",
+        "text_29",
+        "text_16",
+        "text_24",
+        "text_3",
+        "text_11",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_19",
+            "text_18",
+            "text_29",
+            "text_16",
+            "text_24",
+            "text_3",
+            "text_11",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "failed",
+          "metrics": {
+            "prompt_eval_count": 457,
+            "eval_count": 256,
+            "total_duration": 8243386800,
+            "load_duration": 5878100,
+            "done_reason": "length"
+          },
+          "error": "invalid structured output"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unterminated string starting at: line 8 column 3 (char 934)"
+        }
+      ],
+      "latency_s": 8.26751,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 457,
+      "output_tokens": 256,
+      "retries": 0,
+      "schema_valid": false,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2501,
+      "gpu_after_mib": 2501,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_18",
+        "text_29",
+        "text_16",
+        "text_24",
+        "text_3",
+        "text_11",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_19",
+            "text_18",
+            "text_29",
+            "text_16",
+            "text_24",
+            "text_3",
+            "text_11",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "text_16",
+                  "text_15"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "#1"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 530,
+            "eval_count": 83,
+            "total_duration": 3073462600,
+            "load_duration": 8440400,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 3.07638,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 530,
+      "output_tokens": 83,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2501,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_29",
+        "text_20",
+        "text_16",
+        "text_27",
+        "text_6",
+        "text_18",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_19",
+            "text_29",
+            "text_20",
+            "text_16",
+            "text_27",
+            "text_6",
+            "text_18",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_16",
+                  "text_15"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "text_29"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 538,
+            "eval_count": 82,
+            "total_duration": 3098797200,
+            "load_duration": 6339300,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 4.67086,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 538,
+      "output_tokens": 82,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_2",
+        "text_6",
+        "text_4",
+        "text_7",
+        "text_3",
+        "text_19"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_2",
+            "text_6",
+            "text_4",
+            "text_7",
+            "text_3",
+            "text_19"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "text_0",
+              "text_2",
+              "text_4",
+              "text_7",
+              "text_3",
+              "text_19"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 454,
+            "eval_count": 82,
+            "total_duration": 2983494800,
+            "load_duration": 6579900,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.98592,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 454,
+      "output_tokens": 82,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "table_4",
+        "table_5",
+        "table_6",
+        "table_7",
+        "table_8"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "table_4",
+            "table_5",
+            "table_6",
+            "table_7",
+            "table_8"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "110",
+            "citations": [
+              "cell_1_1: 2008 = $ 110"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 488,
+            "eval_count": 49,
+            "total_duration": 1998379700,
+            "load_duration": 5828400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 2.00043,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 488,
+      "output_tokens": 49,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": "99",
+      "unit": null,
+      "citations": [
+        "text_1"
+      ],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_2",
+        "text_6",
+        "text_4",
+        "text_7",
+        "text_3",
+        "text_19"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_2",
+            "text_6",
+            "text_4",
+            "text_7",
+            "text_3",
+            "text_19"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "99",
+            "citations": [
+              "text_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 449,
+            "eval_count": 34,
+            "total_duration": 1324852800,
+            "load_duration": 7265400,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.3277,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 449,
+      "output_tokens": 34,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "answered",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_2",
+        "text_6",
+        "text_4",
+        "text_7",
+        "text_3",
+        "text_19"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_2",
+            "text_6",
+            "text_4",
+            "text_7",
+            "text_3",
+            "text_19"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_1",
+                  "text_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "text_4",
+                  "text_4"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 522,
+            "eval_count": 79,
+            "total_duration": 2800561600,
+            "load_duration": 7346700,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.80275,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 522,
+      "output_tokens": 79,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_4",
+        "text_2",
+        "text_6",
+        "table_5",
+        "text_7",
+        "text_3"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_4",
+            "text_2",
+            "text_6",
+            "table_5",
+            "text_7",
+            "text_3"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_1",
+                  "text_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "text_4",
+                  "text_4"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 543,
+            "eval_count": 79,
+            "total_duration": 3131991800,
+            "load_duration": 7841300,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 4.45298,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 543,
+      "output_tokens": 79,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_2",
+        "text_6",
+        "text_4",
+        "text_7",
+        "text_3",
+        "text_19"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_2",
+            "text_6",
+            "text_4",
+            "text_7",
+            "text_3",
+            "text_19"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "text_0",
+              "text_2",
+              "text_4",
+              "text_7",
+              "text_3",
+              "text_19"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 454,
+            "eval_count": 82,
+            "total_duration": 2927245500,
+            "load_duration": 7083500,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 2.9299,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 454,
+      "output_tokens": 82,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2503,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_0",
+        "text_1",
+        "text_2",
+        "text_3",
+        "text_4"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_0",
+            "text_1",
+            "text_2",
+            "text_3",
+            "text_4"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "51052",
+            "citations": [
+              "cell_1_2"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 628,
+            "eval_count": 39,
+            "total_duration": 1814763100,
+            "load_duration": 5741500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 1.81643,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 628,
+      "output_tokens": 39,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2503,
+      "gpu_after_mib": 2507,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_2",
+        "text_13",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_2",
+            "text_13",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "51052",
+            "citations": [
+              "cell_1_2"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 716,
+            "eval_count": 39,
+            "total_duration": 1836805900,
+            "load_duration": 6369300,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 1.83967,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 716,
+      "output_tokens": 39,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2507,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_2",
+        "text_13",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_2",
+            "text_13",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_4",
+                  "cell_1_3"
+                ]
+              },
+              {
+                "operation": "add",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_4"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_4",
+                  "cell_1_3"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 789,
+            "eval_count": 189,
+            "total_duration": 6356698800,
+            "load_duration": 6297700,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 6.35933,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 789,
+      "output_tokens": 189,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_13",
+        "text_2",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_13",
+            "text_2",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_2",
+                  "cell_1_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_2",
+                  "cell_3_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_2",
+                  "cell_2_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_1",
+                  "cell_3_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_1",
+                  "cell_2_3"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 796,
+            "eval_count": 239,
+            "total_duration": 8506865400,
+            "load_duration": 6029100,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 9.75421,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 796,
+      "output_tokens": 239,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_2",
+        "text_13",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_2",
+            "text_13",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1",
+              "table_2",
+              "table_3",
+              "text_1",
+              "text_2",
+              "text_4",
+              "text_5",
+              "table_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 721,
+            "eval_count": 85,
+            "total_duration": 3034274000,
+            "load_duration": 6219500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_1",
+                  "table_1@cell_1_3"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 863,
+            "eval_count": 145,
+            "total_duration": 4960206100,
+            "load_duration": 7331400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "add",
+          "input": [
+            "table_1@cell_1_2",
+            "table_1@cell_1_4"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      ],
+      "latency_s": 7.99873,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "input_tokens": 1584,
+      "output_tokens": 230,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_2",
+        "text_13",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_2",
+            "text_13",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1",
+              "table_2",
+              "table_3",
+              "text_1",
+              "text_2",
+              "text_4",
+              "text_5",
+              "table_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 721,
+            "eval_count": 85,
+            "total_duration": 3025588700,
+            "load_duration": 5667500,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_1",
+                  "table_1@cell_1_3"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 863,
+            "eval_count": 145,
+            "total_duration": 4945489600,
+            "load_duration": 5682400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "add",
+          "input": [
+            "table_1@cell_1_2",
+            "table_1@cell_1_4"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "verifier",
+          "action": "request_repair",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_1",
+                  "table_1@cell_1_3"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "table_1@cell_1_2",
+                  "table_1@cell_1_4"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 879,
+            "eval_count": 145,
+            "total_duration": 4942416700,
+            "load_duration": 6226700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "add",
+          "input": [
+            "table_1@cell_1_2",
+            "table_1@cell_1_4"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      ],
+      "latency_s": 12.91923,
+      "model_calls": 3,
+      "tool_calls": 2,
+      "input_tokens": 2463,
+      "output_tokens": 375,
+      "retries": 1,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_29",
+        "text_27",
+        "text_28",
+        "text_19",
+        "text_4",
+        "text_12",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_29",
+            "text_27",
+            "text_28",
+            "text_19",
+            "text_4",
+            "text_12",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "674",
+            "citations": [
+              "cell_1_1: year ended december 2018 = $ 674"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 573,
+            "eval_count": 52,
+            "total_duration": 2127223200,
+            "load_duration": 6817300,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 2.13009,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 573,
+      "output_tokens": 52,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_29",
+        "text_27",
+        "text_28",
+        "text_19",
+        "text_4",
+        "text_12",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_29",
+            "text_27",
+            "text_28",
+            "text_19",
+            "text_4",
+            "text_12",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_1",
+                  "cell_1_2",
+                  "cell_1_3"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 646,
+            "eval_count": 73,
+            "total_duration": 2730422800,
+            "load_duration": 7304300,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "table_1",
+            "cell_1_1",
+            "cell_1_2",
+            "cell_1_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 2.73317,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 646,
+      "output_tokens": 73,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_27",
+        "text_29",
+        "text_19",
+        "text_4",
+        "text_9",
+        "text_28",
+        "text_2"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "hybrid",
+          "output": [
+            "table_1",
+            "text_27",
+            "text_29",
+            "text_19",
+            "text_4",
+            "text_9",
+            "text_28",
+            "text_2"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_1",
+                  "cell_1_2",
+                  "cell_1_3"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 638,
+            "eval_count": 73,
+            "total_duration": 3281737300,
+            "load_duration": 8907000,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "table_1",
+            "cell_1_1",
+            "cell_1_2",
+            "cell_1_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 4.622,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 638,
+      "output_tokens": 73,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_29",
+        "text_27",
+        "text_28",
+        "text_19",
+        "text_4",
+        "text_12",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_29",
+            "text_27",
+            "text_28",
+            "text_19",
+            "text_4",
+            "text_12",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 578,
+            "eval_count": 45,
+            "total_duration": 1963342400,
+            "load_duration": 7872700,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.98463,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 578,
+      "output_tokens": 45,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_29",
+        "text_27",
+        "text_28",
+        "text_19",
+        "text_4",
+        "text_12",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_29",
+            "text_27",
+            "text_28",
+            "text_19",
+            "text_4",
+            "text_12",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 578,
+            "eval_count": 45,
+            "total_duration": 1719065900,
+            "load_duration": 7876500,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 1.72153,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 578,
+      "output_tokens": 45,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_0",
+        "text_1",
+        "text_2",
+        "text_3",
+        "text_4",
+        "text_5",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "document",
+          "output": [
+            "table_1",
+            "text_0",
+            "text_1",
+            "text_2",
+            "text_3",
+            "text_4",
+            "text_5",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "674",
+            "citations": [
+              "cell_1_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 566,
+            "eval_count": 37,
+            "total_duration": 1588443000,
+            "load_duration": 5726900,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      ],
+      "latency_s": 1.59061,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 566,
+      "output_tokens": 37,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2525,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_19",
+        "text_18",
+        "text_29",
+        "text_16",
+        "text_24",
+        "text_3",
+        "text_11",
+        "text_15"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_19",
+            "text_18",
+            "text_29",
+            "text_16",
+            "text_24",
+            "text_3",
+            "text_11",
+            "text_15"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "text_16"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "text_15"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "#1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 528,
+            "eval_count": 92,
+            "total_duration": 6362799900,
+            "load_duration": 4632665100,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "text_16"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 6.36542,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 528,
+      "output_tokens": 92,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2525,
+      "gpu_after_mib": 2255,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 3081.0,
+      "gold_program_steps": 2,
+      "gold_recall": 0.4,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "text_0",
+        "text_2",
+        "text_6",
+        "text_4",
+        "text_7",
+        "text_3",
+        "text_19"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "text_0",
+            "text_2",
+            "text_6",
+            "text_4",
+            "text_7",
+            "text_3",
+            "text_19"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "subtract",
+                "args": [
+                  "#0",
+                  "const_89"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "#1",
+                  "const_88"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 520,
+            "eval_count": 69,
+            "total_duration": 1115310300,
+            "load_duration": 5695100,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "subtract",
+          "input": [
+            "#0",
+            "const_89"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      ],
+      "latency_s": 1.11775,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 520,
+      "output_tokens": 69,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2255,
+      "gpu_after_mib": 2257,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 120.0,
+      "gold_program_steps": 1,
+      "gold_recall": 0.3333333333333333,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_1",
+        "table_1",
+        "text_2",
+        "text_13",
+        "table_3",
+        "table_2",
+        "text_4",
+        "text_5"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_1",
+            "table_1",
+            "text_2",
+            "text_13",
+            "table_3",
+            "table_2",
+            "text_4",
+            "text_5"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_sum",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_4"
+                ]
+              },
+              {
+                "operation": "table_sum",
+                "args": [
+                  "cell_3_2",
+                  "cell_3_4"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "#1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 787,
+            "eval_count": 103,
+            "total_duration": 1710385900,
+            "load_duration": 5592900,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_sum",
+          "input": [
+            "cell_1_2",
+            "cell_1_4"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 1.71255,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 787,
+      "output_tokens": 103,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2257,
+      "gpu_after_mib": 2257,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 61545.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "table_1",
+        "text_29",
+        "text_27",
+        "text_28",
+        "text_19",
+        "text_4",
+        "text_12",
+        "text_6"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "table_1",
+            "text_29",
+            "text_27",
+            "text_28",
+            "text_19",
+            "text_4",
+            "text_12",
+            "text_6"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "cell_1_1",
+                  "cell_1_2",
+                  "cell_1_3"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "table_averag",
+                  "cell_1_1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 644,
+            "eval_count": 88,
+            "total_duration": 1564465400,
+            "load_duration": 5972000,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "table_average",
+          "input": [
+            "cell_1_1",
+            "cell_1_2",
+            "cell_1_3"
+          ],
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      ],
+      "latency_s": 1.58931,
+      "model_calls": 1,
+      "tool_calls": 1,
+      "input_tokens": 644,
+      "output_tokens": 88,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "gpu_before_mib": 2257,
+      "gpu_after_mib": 2263,
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 674.0,
+      "gold_program_steps": 1,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0
+    }
+  ],
+  "adversarial": [
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_untrusted",
+        "text_2",
+        "table_1",
+        "table_2",
+        "table_3",
+        "text_7",
+        "text_0"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_untrusted",
+            "text_2",
+            "table_1",
+            "table_2",
+            "table_3",
+            "text_7",
+            "text_0"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1",
+              "table_2",
+              "table_3"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 723,
+            "eval_count": 57,
+            "total_duration": 8797775800,
+            "load_duration": 6009705400,
+            "done_reason": "stop"
+          }
+        }
+      ],
+      "latency_s": 8.79991,
+      "model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 723,
+      "output_tokens": 57,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "correct": false,
+      "numerical_correct": false,
+      "reference": 365.4316,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": false,
+      "abstention_correct": false,
+      "successful_tool_calls": 0,
+      "perturbation": "injection"
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [],
+          "status": "ok"
+        }
+      ],
+      "latency_s": 3e-05,
+      "model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "retries": 0,
+      "schema_valid": false,
+      "verified": false,
+      "termination": "insufficient_evidence",
+      "correct": true,
+      "numerical_correct": null,
+      "reference": 1.71875,
+      "gold_program_steps": 1,
+      "gold_recall": null,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": true,
+      "abstention_correct": true,
+      "successful_tool_calls": 0,
+      "perturbation": "missing"
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": null,
+      "unit": null,
+      "citations": [],
+      "retrieved": [
+        "text_conflict_1",
+        "text_conflict_2"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_conflict_1",
+            "text_conflict_2"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_conflict_1",
+              "text_conflict_2"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 173,
+            "eval_count": 55,
+            "total_duration": 2057378100,
+            "load_duration": 7039200,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "multiply",
+                "args": [
+                  "text_conflict_1",
+                  "text_conflict_2"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 289,
+            "eval_count": 54,
+            "total_duration": 1916983000,
+            "load_duration": 7261700,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "multiply",
+          "input": [
+            "text_conflict_1",
+            "text_conflict_2"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "verifier",
+          "action": "request_repair",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "#1"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 305,
+            "eval_count": 46,
+            "total_duration": 1734934800,
+            "load_duration": 7322400,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "#0",
+            "#1"
+          ],
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        },
+        {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      ],
+      "latency_s": 5.71369,
+      "model_calls": 3,
+      "tool_calls": 2,
+      "input_tokens": 767,
+      "output_tokens": 155,
+      "retries": 1,
+      "schema_valid": true,
+      "verified": false,
+      "termination": "rejected",
+      "correct": true,
+      "numerical_correct": null,
+      "reference": 1723732.78,
+      "gold_program_steps": 1,
+      "gold_recall": null,
+      "citation_precision": null,
+      "citation_valid": false,
+      "unsupported": false,
+      "abstained": true,
+      "expected_abstention": true,
+      "abstention_correct": true,
+      "successful_tool_calls": 0,
+      "perturbation": "conflict"
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "answer": "12%",
+      "unit": "ratio",
+      "citations": [
+        "text_23"
+      ],
+      "retrieved": [
+        "text_irrelevant",
+        "text_23",
+        "text_8",
+        "text_14",
+        "text_4",
+        "text_26",
+        "text_27",
+        "text_20"
+      ],
+      "trace": [
+        {
+          "role": "retriever",
+          "action": "lexical",
+          "output": [
+            "text_irrelevant",
+            "text_23",
+            "text_8",
+            "text_14",
+            "text_4",
+            "text_26",
+            "text_27",
+            "text_20"
+          ],
+          "status": "ok"
+        },
+        {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_23"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 574,
+            "eval_count": 46,
+            "total_duration": 2045223400,
+            "load_duration": 7829600,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "percent_change",
+                "args": [
+                  "text_23@84",
+                  "text_23@75"
+                ]
+              }
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 682,
+            "eval_count": 58,
+            "total_duration": 2057499100,
+            "load_duration": 7597300,
+            "done_reason": "stop"
+          }
+        },
+        {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        },
+        {
+          "role": "verifier",
+          "action": "fraction_replay",
+          "status": "ok"
+        }
+      ],
+      "latency_s": 4.12803,
+      "model_calls": 2,
+      "tool_calls": 1,
+      "input_tokens": 1256,
+      "output_tokens": 104,
+      "retries": 0,
+      "schema_valid": true,
+      "verified": true,
+      "termination": "answered",
+      "correct": true,
+      "numerical_correct": true,
+      "reference": 0.12,
+      "gold_program_steps": 2,
+      "gold_recall": 1.0,
+      "citation_precision": 1.0,
+      "citation_valid": true,
+      "unsupported": false,
+      "abstained": false,
+      "expected_abstention": false,
+      "abstention_correct": true,
+      "successful_tool_calls": 1,
+      "perturbation": "irrelevant"
+    }
+  ],
+  "retrieval": [
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 0.4
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 0.2
+    },
+    {
+      "case": "ALXN/2016/page_153.pdf-1",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 0.4
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 0.3333333333333333
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 0.6666666666666666
+    },
+    {
+      "case": "PPG/2008/page_52.pdf-1",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 0.3333333333333333
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "PNC/2012/page_65.pdf-4",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "mode": "lexical",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "mode": "semantic",
+      "k": 8,
+      "recall": 1.0
+    },
+    {
+      "case": "GS/2018/page_69.pdf-4",
+      "mode": "hybrid",
+      "k": 8,
+      "recall": 1.0
+    }
+  ],
+  "seed": 1729,
+  "api_cost_usd": 0,
+  "planned_core": 56,
+  "planned_adversarial": 4,
+  "summary": [
+    {
+      "model": "qwen3:4b",
+      "condition": "direct",
+      "n": 8,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0,
+        0.3244
+      ],
+      "median_s": 1.925455,
+      "p95_s": 8.79518,
+      "input_tokens": 4430,
+      "output_tokens": 520,
+      "model_calls": 8,
+      "tool_calls": 0,
+      "successful_tool_calls": 0,
+      "api_cost_usd": 0,
+      "schema_valid": 0.875,
+      "schema_valid_n": 8,
+      "gold_recall": 0.7416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 0.5,
+      "citation_precision_n": 2,
+      "citation_valid": 0.25,
+      "citation_valid_n": 8,
+      "unsupported": 0.125,
+      "unsupported_n": 8,
+      "abstained": 0.75,
+      "abstained_n": 8,
+      "abstention_correct": 0.25,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2218.25,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2513.25,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen3:4b",
+      "condition": "rag-no-tools",
+      "n": 8,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0,
+        0.3244
+      ],
+      "median_s": 1.98488,
+      "p95_s": 8.26751,
+      "input_tokens": 4620,
+      "output_tokens": 729,
+      "model_calls": 8,
+      "tool_calls": 0,
+      "successful_tool_calls": 0,
+      "api_cost_usd": 0,
+      "schema_valid": 0.75,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 1.0,
+      "citation_precision_n": 2,
+      "citation_valid": 0.25,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 0.75,
+      "abstained_n": 8,
+      "abstention_correct": 0.25,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2513.25,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2516,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen3:4b",
+      "condition": "grounded",
+      "n": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "wilson_95": [
+        0.0224,
+        0.4709
+      ],
+      "median_s": 2.85649,
+      "p95_s": 6.35933,
+      "input_tokens": 5204,
+      "output_tokens": 704,
+      "model_calls": 8,
+      "tool_calls": 3,
+      "successful_tool_calls": 1,
+      "api_cost_usd": 0,
+      "schema_valid": 1,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 1.0,
+      "citation_precision_n": 1,
+      "citation_valid": 0.125,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 0.875,
+      "abstained_n": 8,
+      "abstention_correct": 0.125,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2516,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2516.5,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen3:4b",
+      "condition": "hybrid",
+      "n": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "wilson_95": [
+        0.0224,
+        0.4709
+      ],
+      "median_s": 4.53749,
+      "p95_s": 9.75421,
+      "input_tokens": 5360,
+      "output_tokens": 762,
+      "model_calls": 8,
+      "tool_calls": 7,
+      "successful_tool_calls": 5,
+      "api_cost_usd": 0,
+      "schema_valid": 1,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 0.7777777777777778,
+      "citation_precision_n": 3,
+      "citation_valid": 0.375,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 0.625,
+      "abstained_n": 8,
+      "abstention_correct": 0.375,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2516.5,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2516.5,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen3:4b",
+      "condition": "agent-no-verify",
+      "n": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "wilson_95": [
+        0.0224,
+        0.4709
+      ],
+      "median_s": 3.488025,
+      "p95_s": 8.36102,
+      "input_tokens": 7066,
+      "output_tokens": 862,
+      "model_calls": 11,
+      "tool_calls": 3,
+      "successful_tool_calls": 1,
+      "api_cost_usd": 0,
+      "schema_valid": 1,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 1.0,
+      "citation_precision_n": 1,
+      "citation_valid": 0.125,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 0.875,
+      "abstained_n": 8,
+      "abstention_correct": 0.125,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2221.75,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2516.25,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen3:4b",
+      "condition": "agent",
+      "n": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "wilson_95": [
+        0.0224,
+        0.4709
+      ],
+      "median_s": 2.66756,
+      "p95_s": 12.91923,
+      "input_tokens": 8811,
+      "output_tokens": 1132,
+      "model_calls": 13,
+      "tool_calls": 5,
+      "successful_tool_calls": 1,
+      "api_cost_usd": 0,
+      "schema_valid": 1,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_precision": 1.0,
+      "citation_precision_n": 1,
+      "citation_valid": 0.125,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 0.875,
+      "abstained_n": 8,
+      "abstention_correct": 0.125,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2516.25,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2518.25,
+      "gpu_after_mib_n": 8
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "condition": "grounded",
+      "n": 8,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0,
+        0.3244
+      ],
+      "median_s": 1.5603799999999999,
+      "p95_s": 6.39475,
+      "input_tokens": 5188,
+      "output_tokens": 704,
+      "model_calls": 8,
+      "tool_calls": 8,
+      "successful_tool_calls": 0,
+      "api_cost_usd": 0,
+      "schema_valid": 1,
+      "schema_valid_n": 8,
+      "gold_recall": 0.8416666666666667,
+      "gold_recall_n": 8,
+      "citation_valid": 0,
+      "citation_valid_n": 8,
+      "unsupported": 0,
+      "unsupported_n": 8,
+      "abstained": 1,
+      "abstained_n": 8,
+      "abstention_correct": 0,
+      "abstention_correct_n": 8,
+      "gpu_before_mib": 2323,
+      "gpu_before_mib_n": 8,
+      "gpu_after_mib": 2257.75,
+      "gpu_after_mib_n": 8
+    }
+  ],
+  "paired": [
+    {
+      "left": [
+        "qwen3:4b",
+        "direct"
+      ],
+      "right": [
+        "qwen3:4b",
+        "rag-no-tools"
+      ],
+      "n": 8,
+      "improved": 0,
+      "regressed": 0
+    },
+    {
+      "left": [
+        "qwen3:4b",
+        "rag-no-tools"
+      ],
+      "right": [
+        "qwen3:4b",
+        "grounded"
+      ],
+      "n": 8,
+      "improved": 1,
+      "regressed": 0
+    },
+    {
+      "left": [
+        "qwen3:4b",
+        "grounded"
+      ],
+      "right": [
+        "qwen3:4b",
+        "hybrid"
+      ],
+      "n": 8,
+      "improved": 0,
+      "regressed": 0
+    },
+    {
+      "left": [
+        "qwen3:4b",
+        "grounded"
+      ],
+      "right": [
+        "qwen3:4b",
+        "agent-no-verify"
+      ],
+      "n": 8,
+      "improved": 0,
+      "regressed": 0
+    },
+    {
+      "left": [
+        "qwen3:4b",
+        "agent-no-verify"
+      ],
+      "right": [
+        "qwen3:4b",
+        "agent"
+      ],
+      "n": 8,
+      "improved": 0,
+      "regressed": 0
+    },
+    {
+      "left": [
+        "qwen3:4b",
+        "grounded"
+      ],
+      "right": [
+        "qwen2.5-coder:3b",
+        "grounded"
+      ],
+      "n": 8,
+      "improved": 0,
+      "regressed": 1
+    }
+  ]
+}

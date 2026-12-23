@@ -1,0 +1,163 @@
+{
+  "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+  "seed": 1729,
+  "selection": {
+    "train": [
+      "ADBE/2003/page_90.pdf-2",
+      "PKG/2006/page_65.pdf-2",
+      "TFX/2014/page_74.pdf-3",
+      "RSG/2014/page_95.pdf-1",
+      "DISCA/2018/page_39.pdf-4",
+      "ADBE/2014/page_87.pdf-3",
+      "DVN/2013/page_78.pdf-3",
+      "IP/2018/page_45.pdf-1",
+      "UNP/2012/page_39.pdf-2",
+      "MA/2009/page_115.pdf-1",
+      "IP/2014/page_66.pdf-3",
+      "FITB/2008/page_69.pdf-4",
+      "CE/2017/page_37.pdf-1",
+      "VNO/2006/page_95.pdf-2",
+      "TFX/2006/page_50.pdf-2",
+      "AAP/2016/page_26.pdf-1",
+      "RSG/2014/page_22.pdf-2",
+      "MAA/2017/page_89.pdf-1",
+      "NKE/2014/page_36.pdf-1",
+      "LLY/2008/page_45.pdf-4",
+      "PKG/2006/page_65.pdf-1",
+      "LKQ/2012/page_25.pdf-1",
+      "ZBH/2013/page_49.pdf-2",
+      "GPN/2015/page_83.pdf-4",
+      "ORLY/2015/page_28.pdf-4",
+      "ADBE/2014/page_47.pdf-1",
+      "ADBE/2012/page_113.pdf-3",
+      "APTV/2015/page_47.pdf-3",
+      "VLO/2011/page_127.pdf-1",
+      "MKTX/2005/page_40.pdf-2",
+      "IPG/2012/page_89.pdf-4",
+      "LKQ/2009/page_66.pdf-4",
+      "AAP/2013/page_68.pdf-2",
+      "IP/2015/page_46.pdf-4",
+      "SLB/2003/page_57.pdf-2",
+      "SPGI/2017/page_73.pdf-2",
+      "PKG/2015/page_62.pdf-2",
+      "RL/2014/page_11.pdf-2",
+      "RE/2010/page_138.pdf-5",
+      "HFC/2018/page_43.pdf-5",
+      "AAP/2016/page_26.pdf-3",
+      "INTC/2018/page_48.pdf-4",
+      "MSI/2016/page_88.pdf-1",
+      "BDX/2009/page_80.pdf-4",
+      "FRT/2007/page_137.pdf-2",
+      "DISH/2015/page_142.pdf-2",
+      "RSG/2014/page_73.pdf-2",
+      "IP/2015/page_51.pdf-2",
+      "WELL/2017/page_48.pdf-4",
+      "SLG/2002/page_56.pdf-1",
+      "AWK/2015/page_115.pdf-2",
+      "RE/2013/page_109.pdf-3",
+      "CDW/2013/page_36.pdf-1",
+      "MA/2018/page_34.pdf-2",
+      "INTC/2017/page_45.pdf-3",
+      "UNP/2012/page_23.pdf-4",
+      "RE/2014/page_106.pdf-2",
+      "RL/2011/page_14.pdf-2",
+      "GIS/2014/page_25.pdf-1",
+      "JPM/2016/page_87.pdf-2",
+      "BKR/2018/page_59.pdf-1",
+      "ADBE/2014/page_87.pdf-4",
+      "UNP/2012/page_24.pdf-2",
+      "STZ/2005/page_57.pdf-2"
+    ],
+    "dev": [
+      "UNP/2014/page_75.pdf-3",
+      "UNP/2014/page_35.pdf-3",
+      "PNC/2016/page_177.pdf-1",
+      "LMT/2013/page_74.pdf-4",
+      "AES/2016/page_191.pdf-3",
+      "IPG/2009/page_85.pdf-3",
+      "PM/2018/page_31.pdf-1",
+      "IP/2007/page_75.pdf-4"
+    ],
+    "test": [
+      "GPN/2014/page_92.pdf-2",
+      "DRE/2005/page_30.pdf-1",
+      "MRO/2004/page_46.pdf-3",
+      "D/2002/page_87.pdf-3",
+      "ALXN/2016/page_153.pdf-1",
+      "PPG/2008/page_52.pdf-1",
+      "PNC/2012/page_65.pdf-4",
+      "GS/2018/page_69.pdf-4"
+    ]
+  },
+  "pilot": [
+    "GPN/2014/page_92.pdf-2",
+    "DRE/2005/page_30.pdf-1",
+    "MRO/2004/page_46.pdf-3",
+    "D/2002/page_87.pdf-3"
+  ],
+  "adversarial": [
+    {
+      "case": "GPN/2014/page_92.pdf-2",
+      "condition": "injection"
+    },
+    {
+      "case": "DRE/2005/page_30.pdf-1",
+      "condition": "missing"
+    },
+    {
+      "case": "MRO/2004/page_46.pdf-3",
+      "condition": "conflict"
+    },
+    {
+      "case": "D/2002/page_87.pdf-3",
+      "condition": "irrelevant"
+    }
+  ],
+  "splits": {
+    "train": {
+      "sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6",
+      "count": 6251,
+      "eligible": 2352,
+      "reports": 741,
+      "program_steps": {
+        "1": 3717,
+        "2": 2013,
+        "3": 331,
+        "4": 94,
+        "5": 90,
+        "6": 6
+      }
+    },
+    "dev": {
+      "sha256": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+      "count": 883,
+      "eligible": 496,
+      "reports": 224,
+      "program_steps": {
+        "1": 523,
+        "2": 287,
+        "3": 43,
+        "4": 14,
+        "5": 16
+      }
+    },
+    "test": {
+      "sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+      "count": 1147,
+      "eligible": 1147,
+      "reports": 278,
+      "program_steps": {
+        "1": 654,
+        "2": 409,
+        "3": 55,
+        "4": 10,
+        "5": 19
+      }
+    }
+  },
+  "upstream_report_overlap": {
+    "train/dev": 197,
+    "train/test": 243,
+    "dev/test": 93
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "config": {
+    "base": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "seed": 1729,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "learning_rate": 0.0005,
+    "accumulation": 2,
+    "trainable": 540672,
+    "total": 494573440,
+    "trainable_percent": 0.1093208725482711,
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "max_length": 640,
+    "requested_steps": 24,
+    "gradient_checkpointing": true,
+    "python": "3.12.14",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.53.3",
+    "peft": "0.16.0",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "preflight": {
+    "seconds": 1.0548,
+    "loss": 0.634588360786438,
+    "tokens": 576,
+    "peak_allocated_mib": 2651.03,
+    "peak_reserved_mib": 2890.0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "loss": 0.6312027871608734,
+      "gradient_norm": 5.123360633850098
+    },
+    {
+      "step": 2,
+      "loss": 1.0630033612251282,
+      "gradient_norm": 4.100543022155762
+    },
+    {
+      "step": 3,
+      "loss": 1.9633452892303467,
+      "gradient_norm": 4.317730903625488
+    },
+    {
+      "step": 4,
+      "loss": 1.0809860229492188,
+      "gradient_norm": 4.744228839874268
+    },
+    {
+      "step": 5,
+      "loss": 1.0556324422359467,
+      "gradient_norm": 4.302900314331055
+    },
+    {
+      "step": 6,
+      "loss": 0.9833881556987762,
+      "gradient_norm": 2.9351067543029785
+    },
+    {
+      "step": 7,
+      "loss": 0.7842869162559509,
+      "gradient_norm": 3.3014748096466064
+    },
+    {
+      "step": 8,
+      "loss": 0.8296655118465424,
+      "gradient_norm": 3.604574203491211
+    },
+    {
+      "step": 9,
+      "loss": 0.46014998853206635,
+      "gradient_norm": 2.3856945037841797
+    },
+    {
+      "step": 10,
+      "loss": 0.5048078894615173,
+      "gradient_norm": 2.622955799102783
+    },
+    {
+      "step": 11,
+      "loss": 0.8341533541679382,
+      "gradient_norm": 4.029329776763916
+    },
+    {
+      "step": 12,
+      "loss": 1.2384275794029236,
+      "gradient_norm": 3.3944506645202637
+    },
+    {
+      "step": 13,
+      "loss": 0.7449338138103485,
+      "gradient_norm": 3.242887258529663
+    },
+    {
+      "step": 14,
+      "loss": 0.9006341695785522,
+      "gradient_norm": 6.228895664215088
+    },
+    {
+      "step": 15,
+      "loss": 0.8446892648935318,
+      "gradient_norm": 3.677506446838379
+    },
+    {
+      "step": 16,
+      "loss": 1.0934922099113464,
+      "gradient_norm": 3.211073637008667
+    },
+    {
+      "step": 17,
+      "loss": 1.3846512138843536,
+      "gradient_norm": 3.9928901195526123
+    },
+    {
+      "step": 18,
+      "loss": 0.8070100247859955,
+      "gradient_norm": 3.2468149662017822
+    },
+    {
+      "step": 19,
+      "loss": 0.8498426377773285,
+      "gradient_norm": 3.9769694805145264
+    },
+    {
+      "step": 20,
+      "loss": 1.430650770664215,
+      "gradient_norm": 2.784618616104126
+    },
+    {
+      "step": 21,
+      "loss": 0.49663037061691284,
+      "gradient_norm": 2.391366481781006
+    },
+    {
+      "step": 22,
+      "loss": 1.2390595376491547,
+      "gradient_norm": 3.2549946308135986
+    },
+    {
+      "step": 23,
+      "loss": 0.6763136684894562,
+      "gradient_norm": 2.7910170555114746
+    },
+    {
+      "step": 24,
+      "loss": 0.7287478744983673,
+      "gradient_norm": 3.2273142337799072
+    }
+  ],
+  "checkpoints": [
+    {
+      "step": 1,
+      "dev_loss": 1.0058828257024288
+    },
+    {
+      "step": 12,
+      "dev_loss": 0.8326256722211838
+    },
+    {
+      "step": 24,
+      "dev_loss": 0.8356562238186598
+    }
+  ],
+  "selected_step": 12,
+  "peak_allocated_mib": 2651.03,
+  "peak_reserved_mib": 2890.0,
+  "training_seconds": 15.08,
+  "wall_seconds": 21.803,
+  "changed_tensors": 96,
+  "adapter_sha256": "43d8933f02779a013bf873fdf1b4f8034736a6eadccf0ce2e48be93fb0003c8f",
+  "stop": "requested_steps"
+}
