@@ -14,7 +14,8 @@ type Summary = {
 };
 type Evidence = {id: string; text: string; cells: string[]};
 type CaseData = {id: string; question: string; evidence: Evidence[]; step_count: number; reference: Scalar};
-type Benchmark = {summary?: Summary[]; results?: Outcome[]; adversarial?: Outcome[]; planned_core?: number};
+type Benchmark = {summary?: Summary[]; results?: Outcome[]; adversarial?: Outcome[]; planned_core?: number;
+  completed?: number; planned?: number};
 type Training = {
   config?: {trainable: number; total: number; trainable_percent: number; gpu: string};
   selected_step?: number; steps?: {step: number; loss: number}[];
@@ -26,6 +27,7 @@ type Manifest = {
   splits?: Record<string, {count: number; eligible: number; reports: number; program_steps: Record<string, number>}>;
 };
 type Project = {pilot: Benchmark; adaptation: Benchmark; training: Training; manifest: Manifest;
+  followup: Benchmark; followup_training: Training; followup_adaptation: Benchmark;
   models: string[]; conditions: string[]; data_available: boolean};
 type Child = Node | string | number | null | undefined;
 
@@ -232,6 +234,7 @@ function experiments(project: Project) {
   const items = project.pilot.summary ?? [];
   const outcomes = project.pilot.results ?? [];
   const adversarial = project.pilot.adversarial ?? [];
+  const fresh = project.followup.summary ?? [];
   main.replaceChildren(headline("Benchmark", "Experiment comparisons", "Matched FinQA questions across retrieval, tools and verification."));
   const chart = plot("Accuracy and latency", "Scatter plot of numerical accuracy against median wall-clock latency. Values are listed in the comparison table.",
     "Median latency (seconds)", "Answer accuracy", items.map(item => [item.median_s, item.accuracy,
@@ -240,6 +243,11 @@ function experiments(project: Project) {
     ["Condition", "Case", "Outcome"], adversarial.map(item => [item.perturbation, item.case,
       item.correct ? pill("Passed", "ok") : pill("Failed", "warn")])) : tag("p", "empty", "No robustness results yet."));
   main.append(tag("div", "stack",
+    panel("Fresh report-disjoint evaluation", comparisons(fresh, "Follow-up cohort"),
+      pill(`${project.followup.completed ?? 0}/${project.followup.planned ?? 400} runs`)),
+    fresh.length ? plot("Follow-up accuracy and latency", "Accuracy versus median latency for the fresh cohort",
+      "Median latency (seconds)", "Answer accuracy", fresh.map(item => [item.median_s, item.accuracy, labels[item.condition]]),
+      Math.max(1, ...fresh.map(item => item.median_s)) * 1.05, 1) : null,
     panel("Matched outcomes", comparisons(items, "Numerical correctness and inference cost by condition"),
       pill(`${outcomes.length}/${project.pilot.planned_core ?? 0} runs`)),
     tag("div", "layout", chart, checks)));
@@ -247,7 +255,8 @@ function experiments(project: Project) {
 
 function adaptation(project: Project) {
   main.replaceChildren(headline("Model adaptation", "LoRA training and evaluation", "Completion-only program generation with a frozen Qwen2.5-0.5B-Instruct backbone."));
-  const training = project.training;
+  const expanded = Boolean(project.followup_training.steps?.length);
+  const training = expanded ? project.followup_training : project.training;
   const config = training.config;
   const steps = training.steps ?? [];
   if (!config || !steps.length) {
@@ -268,7 +277,8 @@ function adaptation(project: Project) {
   panel("Development checkpoints", table("Mean held-out development loss", ["Step", "Loss", "Selection"],
     (training.checkpoints ?? []).map(item => [item.step, item.dev_loss.toFixed(4),
       item.step === training.selected_step ? pill("Selected", "ok") : "—"])))),
-  panel("Base and adapted model", comparisons(project.adaptation.summary ?? [], "Identical held-out questions and greedy decoding"))));
+  panel("Base and adapted model", comparisons(project.followup_adaptation.summary ?? [], "Fresh evaluation cohort")),
+  panel("Published pilot adaptation", comparisons(project.adaptation.summary ?? [], "Original held-out cohort"))));
 }
 
 function dataset(project: Project, state: ReturnType<typeof selection>) {
@@ -288,6 +298,7 @@ function dataset(project: Project, state: ReturnType<typeof selection>) {
     });
     return link;
   };
+  const followup = project.followup.results ?? [];
   main.append(tag("div", "stack", panel("Official split inventory", table(`FinQA revision ${manifest.revision?.slice(0, 8) ?? "—"} · seed ${manifest.seed ?? "—"}`,
     ["Split", "Original cases", "Eligible cases", "Reports", "Program steps → cases"], splitRows)),
   panel("Frozen test set", table("Select a sample to inspect the financial report", ["Held-out case", "Recorded runs"],
@@ -296,7 +307,10 @@ function dataset(project: Project, state: ReturnType<typeof selection>) {
     ["Case", "Model", "Condition", "Termination", "Answer", "Reference"], failed.map(row => [
       sampleLink(row.case, row), row.model, labels[row.condition] ?? row.condition, row.termination ?? "—",
       row.answer ?? "Abstained", String(row.reference ?? "—"),
-    ])))));
+    ]))),
+  followup.length ? panel("Follow-up failures", table("Incorrect answers and abstentions on the fresh cohort",
+    ["Case", "Condition", "Termination", "Observed", "Reference"], followup.map(row =>
+      [row.case, labels[row.condition], row.termination, row.answer ?? "Abstained", String(row.reference ?? "—")]))) : null));
 }
 
 async function start() {

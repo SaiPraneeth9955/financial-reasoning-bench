@@ -1,0 +1,3246 @@
+{
+  "original": [
+    {
+      "case": "ADBE/2003/page_90.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2006/page_65.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TFX/2014/page_74.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RSG/2014/page_95.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DISCA/2018/page_39.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "ADBE/2014/page_87.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DVN/2013/page_78.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "IP/2018/page_45.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_39.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "MA/2009/page_115.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2014/page_66.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "FITB/2008/page_69.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2017/page_37.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VNO/2006/page_95.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TFX/2006/page_50.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2016/page_26.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RSG/2014/page_22.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MAA/2017/page_89.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NKE/2014/page_36.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LLY/2008/page_45.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2006/page_65.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LKQ/2012/page_25.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2013/page_49.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "GPN/2015/page_83.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ORLY/2015/page_28.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2014/page_47.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ADBE/2012/page_113.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "APTV/2015/page_47.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VLO/2011/page_127.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "MKTX/2005/page_40.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "IPG/2012/page_89.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "LKQ/2009/page_66.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAP/2013/page_68.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IP/2015/page_46.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2003/page_57.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SPGI/2017/page_73.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "PKG/2015/page_62.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2014/page_11.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2010/page_138.pdf-5",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HFC/2018/page_43.pdf-5",
+      "target_execution_correct": true,
+      "gold_recall": 0.25
+    },
+    {
+      "case": "AAP/2016/page_26.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "INTC/2018/page_48.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MSI/2016/page_88.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "BDX/2009/page_80.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "FRT/2007/page_137.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISH/2015/page_142.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2014/page_73.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2015/page_51.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    }
+  ],
+  "expanded": [
+    {
+      "case": "STT/2012/page_42.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2006/page_45.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2007/page_117.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.16666666666666666
+    },
+    {
+      "case": "ZBH/2004/page_50.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PPG/2015/page_40.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2013/page_175.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "STT/2001/page_85.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2015/page_51.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VRTX/2005/page_48.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AOS/2016/page_24.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2014/page_123.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "CDW/2013/page_33.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_115.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLG/2017/page_114.pdf-6",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AAPL/2010/page_42.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2009/page_65.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DG/2008/page_86.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2013/page_68.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_70.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ILMN/2006/page_86.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MKTX/2005/page_40.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UPS/2013/page_56.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2011/page_86.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2012/page_71.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IQV/2016/page_65.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ILMN/2006/page_57.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STZ/2005/page_57.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "CE/2005/page_167.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RE/2010/page_138.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.42857142857142855
+    },
+    {
+      "case": "SLG/2009/page_79.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2013/page_35.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2009/page_28.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HII/2011/page_100.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VLO/2012/page_27.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WRK/2019/page_31.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MMM/2012/page_105.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2015/page_9.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EW/2014/page_68.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "C/2016/page_333.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_70.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2012/page_123.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ETR/2009/page_141.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "INTC/2018/page_48.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RCL/2005/page_40.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DISH/2014/page_64.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "STT/2013/page_175.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NKE/2014/page_36.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IQV/2016/page_65.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VNO/2007/page_192.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "L/2008/page_120.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NKE/2014/page_36.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LMT/2007/page_39.pdf-3",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MKTX/2011/page_43.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BKR/2018/page_105.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2015/page_35.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2001/page_74.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.25
+    },
+    {
+      "case": "UNP/2012/page_20.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2015/page_108.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MRO/2018/page_96.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RCL/2009/page_90.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2016/page_61.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DVN/2017/page_31.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2007/page_48.pdf-1",
+      "target_execution_correct": false,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "PKG/2006/page_65.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2017/page_31.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MO/2017/page_10.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2007/page_83.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "BDX/2009/page_81.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2018/page_61.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2012/page_127.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2018/page_78.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2017/page_58.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PPG/2010/page_68.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2011/page_65.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "TFX/2006/page_50.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "GIS/2008/page_83.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2014/page_70.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TROW/2013/page_25.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AAPL/2007/page_70.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2007/page_117.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "BKR/2018/page_59.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "APTV/2016/page_44.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NCLH/2017/page_57.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BKR/2018/page_127.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "GRMN/2004/page_91.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2012/page_16.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2010/page_50.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VNO/2005/page_69.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2009/page_81.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MA/2009/page_112.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DG/2008/page_73.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BDX/2009/page_81.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2017/page_111.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "SLB/2009/page_65.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SWKS/2010/page_105.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "ADI/2012/page_65.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2010/page_138.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_109.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MAA/2017/page_18.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BLK/2010/page_46.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AES/2011/page_131.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HFC/2011/page_88.pdf-4",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2016/page_26.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2015/page_62.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MA/2018/page_34.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EMR/2018/page_28.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CMCSA/2004/page_30.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2017/page_74.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IPG/2013/page_22.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.25
+    },
+    {
+      "case": "AMAT/2015/page_14.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AMT/2002/page_88.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DISCA/2009/page_149.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2011/page_38.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CDW/2013/page_33.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_79.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "ANET/2017/page_157.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SLB/2006/page_82.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2007/page_96.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "V/2016/page_132.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2012/page_47.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SNPS/2012/page_61.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EW/2004/page_51.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JPM/2016/page_87.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMAT/2012/page_37.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2006/page_31.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TXN/2017/page_55.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_105.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "V/2009/page_88.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2018/page_26.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "STZ/2005/page_57.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2001/page_86.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HII/2011/page_100.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HIG/2012/page_132.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2008/page_30.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "ADBE/2013/page_89.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VTR/2006/page_48.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TROW/2008/page_23.pdf-1",
+      "target_execution_correct": false,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2014/page_40.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "STT/2013/page_54.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "IP/2016/page_52.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BLK/2008/page_75.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "EL/2013/page_117.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2002/page_46.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MAR/2005/page_52.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AMAT/2015/page_31.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VLO/2014/page_23.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2012/page_89.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "WRK/2019/page_51.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HUM/2004/page_78.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HOLX/2005/page_27.pdf-1",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VLO/2011/page_127.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "KMI/2010/page_2.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2018/page_23.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ADBE/2014/page_70.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NKE/2014/page_36.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ILMN/2006/page_92.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2015/page_24.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CNC/2003/page_41.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2014/page_59.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MKTX/2005/page_40.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2013/page_78.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.2222222222222222
+    },
+    {
+      "case": "SWKS/2011/page_112.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DISCA/2018/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMAT/2017/page_31.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2008/page_43.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISCA/2013/page_45.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DVN/2013/page_101.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CB/2009/page_233.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WMT/2018/page_15.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "NCLH/2016/page_84.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UAA/2018/page_40.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMT/2002/page_74.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2014/page_131.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "HUM/2018/page_129.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ILMN/2006/page_92.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "SLG/2009/page_84.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2011/page_90.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SLG/2017/page_114.pdf-5",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ADBE/2009/page_98.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "GPN/2007/page_39.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "BDX/2009/page_80.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "APTV/2018/page_34.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "EOG/2017/page_85.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "C/2016/page_207.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DRE/2004/page_27.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.2
+    },
+    {
+      "case": "AES/2011/page_131.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IQV/2016/page_57.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HIG/2014/page_126.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISCA/2013/page_45.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HFC/2018/page_43.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JPM/2017/page_119.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2013/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "PKG/2004/page_21.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2005/page_18.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_30.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_23.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2018/page_39.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2003/page_126.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2004/page_23.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "MKTX/2014/page_39.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2015/page_11.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HII/2011/page_103.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CDW/2014/page_93.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "ETR/2007/page_36.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2015/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SPGI/2017/page_73.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SLB/2006/page_45.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "LMT/2018/page_104.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2018/page_61.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2014/page_131.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.25
+    },
+    {
+      "case": "PKG/2006/page_27.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BDX/2009/page_81.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WRK/2019/page_135.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "HOLX/2011/page_142.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "ANSS/2014/page_57.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "HII/2013/page_127.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AON/2013/page_54.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2002/page_32.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ALLE/2017/page_29.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2009/page_46.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SWKS/2011/page_82.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2008/page_18.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DRE/2016/page_64.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ORLY/2018/page_30.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "FITB/2013/page_84.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2011/page_37.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EL/2013/page_137.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "GPN/2007/page_18.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_261.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WRK/2019/page_49.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AES/2011/page_260.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AES/2000/page_111.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2013/page_27.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2011/page_24.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2012/page_13.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "DRE/2010/page_59.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "APTV/2015/page_50.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2006/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ABMD/2011/page_33.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2001/page_41.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2006/page_65.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "REGN/2010/page_64.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2014/page_108.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2015/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RCL/2017/page_38.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "AAPL/2002/page_23.pdf-3",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TFX/2014/page_74.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RCL/2011/page_16.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "EMR/2018/page_55.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ALLE/2017/page_118.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CB/2009/page_220.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ABMD/2015/page_93.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2013/page_84.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "WMT/2018/page_46.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMAT/2015/page_33.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "OKE/2007/page_51.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AMAT/2017/page_33.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "UNP/2012/page_47.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WRK/2019/page_136.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2017/page_100.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CDW/2013/page_106.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SLB/2009/page_65.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2018/page_38.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2012/page_42.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "MRO/2012/page_41.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2009/page_20.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UNP/2012/page_30.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2011/page_14.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2008/page_141.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "JPM/2016/page_140.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_21.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2003/page_126.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "IPG/2018/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "NKE/2015/page_37.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2012/page_113.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ORLY/2009/page_77.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STZ/2010/page_51.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ABMD/2011/page_33.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RCL/2009/page_90.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_55.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HII/2011/page_72.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "MRO/2018/page_93.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2012/page_102.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MRO/2012/page_40.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CNC/2005/page_39.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2015/page_83.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "K/2012/page_80.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IP/2015/page_51.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HUM/2013/page_52.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AAL/2017/page_10.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "ZBH/2004/page_65.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "INTC/2016/page_33.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RE/2006/page_122.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2017/page_101.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VTR/2003/page_39.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "EOG/2016/page_80.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2013/page_71.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2016/page_23.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RCL/2006/page_37.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2013/page_41.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2005/page_26.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AMT/2015/page_58.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ORLY/2016/page_29.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CNC/2006/page_37.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2011/page_83.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_260.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IP/2016/page_52.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "PPG/2010/page_68.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_127.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "ADI/2016/page_61.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2015/page_56.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2009/page_81.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_29.pdf-2",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2013/page_71.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RSG/2008/page_141.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HIG/2016/page_253.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RSG/2008/page_56.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "APTV/2018/page_34.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMAT/2017/page_33.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AAPL/2015/page_68.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "PKG/2001/page_86.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HUM/2005/page_80.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAPL/2002/page_63.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "PPG/2005/page_20.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "GPN/2016/page_29.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2014/page_112.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAL/2017/page_10.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ADI/2009/page_60.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UAA/2017/page_86.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2012/page_89.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HUM/2016/page_133.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2010/page_94.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2018/page_34.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2005/page_167.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CAT/2018/page_38.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2007/page_96.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TMUS/2016/page_32.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SNPS/2012/page_61.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2013/page_116.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ALLE/2017/page_29.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WRK/2019/page_103.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UPS/2014/page_35.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADI/2015/page_72.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LLY/2008/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ANET/2017/page_156.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CAG/2007/page_41.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2005/page_57.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HII/2012/page_127.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PPG/2016/page_42.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AMAT/2016/page_32.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "KIM/2014/page_131.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VLO/2015/page_24.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EL/2014/page_70.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CCI/2003/page_21.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2017/page_100.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2012/page_36.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "GRMN/2007/page_76.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "INTC/2017/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "UPS/2005/page_43.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "FITB/2008/page_69.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2017/page_20.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2013/page_89.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "V/2012/page_123.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "UAA/2018/page_40.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VNO/2011/page_85.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EOG/2016/page_74.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2014/page_36.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LKQ/2009/page_77.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2013/page_78.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "CE/2006/page_124.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAP/2006/page_85.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "C/2016/page_333.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2014/page_40.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VLO/2011/page_25.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "SNPS/2013/page_61.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISCA/2017/page_41.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HUM/2007/page_18.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TROW/2009/page_24.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LLY/2008/page_45.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "JKHY/2010/page_50.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2010/page_138.pdf-6",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MKTX/2005/page_40.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "CDW/2014/page_55.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2011/page_17.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_101.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_110.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MRO/2012/page_22.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "IP/2015/page_44.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LMT/2018/page_86.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ABMD/2018/page_112.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2014/page_101.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2004/page_23.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "LMT/2018/page_104.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EMN/2016/page_104.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_61.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HOLX/2011/page_122.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "EW/2014/page_90.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2011/page_114.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LLY/2008/page_43.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "DISCA/2018/page_39.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AWK/2015/page_112.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2014/page_23.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2010/page_134.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EOG/2016/page_78.pdf-1",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2016/page_37.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "DG/2008/page_73.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISH/2002/page_94.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2009/page_81.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_21.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_269.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2010/page_134.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2013/page_32.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "ADBE/2003/page_90.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LKQ/2009/page_66.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "EXPD/2017/page_30.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SWKS/2011/page_82.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "GIS/2006/page_43.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UNP/2017/page_50.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2013/page_109.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HOLX/2005/page_27.pdf-2",
+      "target_execution_correct": false,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NTAP/2014/page_33.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MRO/2018/page_111.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2013/page_32.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_230.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AAP/2006/page_85.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_24.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AWK/2015/page_117.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_109.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "PKG/2001/page_86.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MA/2009/page_120.pdf-4",
+      "target_execution_correct": false,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2012/page_71.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CCI/2004/page_32.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_23.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAL/2018/page_13.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2003/page_111.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2011/page_103.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HIG/2013/page_124.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLG/2010/page_81.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "APTV/2015/page_47.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HOLX/2011/page_122.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLG/2013/page_133.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "LMT/2018/page_104.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2016/page_96.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "GPN/2007/page_39.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.14285714285714285
+    },
+    {
+      "case": "HII/2011/page_69.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CE/2011/page_17.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2014/page_37.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "GIS/2006/page_45.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADI/2015/page_78.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "WELL/2016/page_61.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "WRK/2019/page_103.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "PKG/2006/page_28.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UAA/2017/page_86.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AWK/2015/page_141.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BKNG/2015/page_38.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "FRT/2009/page_124.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "FITB/2008/page_96.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2013/page_39.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2015/page_46.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VRTX/2005/page_103.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "MA/2009/page_120.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SNPS/2003/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HOLX/2004/page_87.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BLK/2010/page_126.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "SLB/2010/page_58.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UAA/2017/page_52.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VLO/2011/page_126.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.4
+    },
+    {
+      "case": "AWK/2015/page_106.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2015/page_20.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2017/page_74.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AMAT/2015/page_31.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RL/2014/page_13.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "JKHY/2011/page_34.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HFC/2018/page_43.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2013/page_39.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2004/page_65.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAP/2013/page_68.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AAPL/2002/page_23.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "FTV/2017/page_45.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "MRO/2018/page_111.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "PKG/2012/page_13.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "STT/2013/page_175.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "NCLH/2017/page_57.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AOS/2003/page_23.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AON/2013/page_32.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "STT/2001/page_41.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "APD/2017/page_37.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BKNG/2015/page_38.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2011/page_72.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VLO/2017/page_28.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RL/2015/page_11.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UNP/2012/page_39.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "INTC/2018/page_50.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2014/page_87.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2006/page_39.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RCL/2011/page_16.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RSG/2014/page_95.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "INTC/2017/page_46.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RE/2010/page_138.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAP/2006/page_85.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "JPM/2016/page_141.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISCA/2016/page_11.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ALLE/2017/page_118.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SPGI/2017/page_81.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HFC/2017/page_103.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAPL/2007/page_48.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HII/2013/page_127.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AWK/2015/page_141.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "IPG/2007/page_97.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BDX/2017/page_28.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.25
+    },
+    {
+      "case": "ADBE/2011/page_101.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AES/2011/page_260.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2018/page_16.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DG/2008/page_73.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RL/2011/page_14.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IP/2014/page_71.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "MAS/2010/page_89.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CMCSA/2004/page_30.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_64.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "HII/2012/page_98.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "AMT/2002/page_88.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "RE/2010/page_42.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2012/page_23.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CE/2005/page_57.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CDNS/2016/page_32.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2007/page_72.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ETR/2009/page_21.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "EOG/2017/page_85.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "WELL/2017/page_48.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADBE/2012/page_87.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2017/page_101.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "BKNG/2017/page_35.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "VLO/2017/page_28.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "TFX/2018/page_47.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AAPL/2012/page_64.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "ABMD/2015/page_86.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2009/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "DISH/2014/page_142.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "UPS/2013/page_56.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EMR/2018/page_41.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2014/page_65.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2013/page_109.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "VLO/2016/page_23.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAPL/2007/page_83.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "JKHY/2008/page_30.pdf-5",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "INTC/2018/page_48.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_216.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "JKHY/2011/page_55.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UNP/2017/page_50.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "AMT/2015/page_58.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLG/2010/page_50.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADI/2009/page_90.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IPG/2018/page_104.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "KIM/2010/page_94.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "NCLH/2016/page_84.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "MAA/2017/page_18.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "RE/2014/page_125.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IP/2013/page_64.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BDX/2016/page_21.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "IPG/2014/page_95.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2010/page_120.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JKHY/2016/page_61.pdf-6",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "MAS/2010/page_86.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "STT/2017/page_101.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RL/2015/page_9.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "INTC/2018/page_48.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ADI/2016/page_61.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "AES/2011/page_270.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AES/2011/page_261.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "MAS/2010/page_29.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "AAPL/2007/page_51.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "EXPD/2018/page_27.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "CAG/2010/page_42.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "CDW/2014/page_93.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "CAG/2007/page_49.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "HUM/2005/page_80.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 0.6666666666666666
+    },
+    {
+      "case": "CB/2009/page_81.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IPG/2012/page_21.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2001/page_41.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "GIS/2006/page_45.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "UPS/2014/page_35.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "UPS/2015/page_35.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "SLB/2011/page_56.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "HFC/2017/page_103.pdf-5",
+      "target_execution_correct": true,
+      "gold_recall": 0.3333333333333333
+    },
+    {
+      "case": "CB/2009/page_220.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "BLK/2010/page_46.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "STT/2001/page_36.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "JPM/2017/page_144.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "LMT/2018/page_85.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "HIG/2013/page_235.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "TFX/2014/page_44.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.75
+    },
+    {
+      "case": "MA/2009/page_123.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "FRT/2007/page_137.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "RE/2012/page_31.pdf-4",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "ZBH/2013/page_57.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 1.0
+    },
+    {
+      "case": "PKG/2006/page_28.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "KIM/2010/page_86.pdf-1",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IPG/2018/page_104.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    },
+    {
+      "case": "BKR/2018/page_127.pdf-3",
+      "target_execution_correct": true,
+      "gold_recall": 0.0
+    },
+    {
+      "case": "IP/2014/page_101.pdf-2",
+      "target_execution_correct": true,
+      "gold_recall": 0.5
+    }
+  ]
+}

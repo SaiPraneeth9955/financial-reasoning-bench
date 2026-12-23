@@ -69,11 +69,22 @@ def favicon():
 
 @app.get("/api/project")
 def project():
+    followup = artifact("followup/evaluation") or artifact("followup/evaluation-release")
+    followup_adaptation = artifact("followup/adaptation")
     return {
         "manifest": artifact("manifest"),
         "pilot": artifact("full") or artifact("pilot"),
         "training": artifact("training"),
         "adaptation": artifact("adaptation"),
+        "followup": {"summary": followup.get("summary", []),
+                     "completed": len(followup.get("results", [])), "planned": 400,
+                     "adversarial": followup.get("robustness", []),
+                     "results": [
+                         {key: row.get(key) for key in ("case", "condition", "answer", "reference", "termination", "correct")}
+                         for row in followup.get("results", []) if not row["correct"]
+                     ]},
+        "followup_training": artifact("followup/training"),
+        "followup_adaptation": {"summary": followup_adaptation.get("summary", [])},
         "models": MODELS,
         "conditions": list(CONDITIONS),
         "data_available": bool(load_cases()),

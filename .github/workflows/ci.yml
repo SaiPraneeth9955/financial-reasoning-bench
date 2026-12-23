@@ -15,6 +15,8 @@ jobs:
       - run: python -m pytest
       - run: python -m scripts.report
       - run: git diff --exit-code -- docs/results.md
+      - run: python -m scripts.followup_report
+      - run: git diff --exit-code -- docs/followup-results.md
       - uses: actions/setup-node@v4
         with:
           node-version: '24'

@@ -1,0 +1,178 @@
+[
+  {
+    "case": "CME/2010/page_123.pdf-5",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 1.929059000000052,
+    "charge_usd": 0,
+    "output": {
+      "answer": "1211143",
+      "citations": [
+        "table_1"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 746,
+      "eval_count": 34,
+      "total_duration": 1837436900,
+      "load_duration": 7419100,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "APD/2018/page_30.pdf-2",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 3.591985200000636,
+    "charge_usd": 0,
+    "output": {
+      "answer": "No information provided",
+      "citations": [
+        "table_1"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 394,
+      "eval_count": 30,
+      "total_duration": 3590187600,
+      "load_duration": 9046500,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "MRO/2013/page_19.pdf-1",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 3.18171380000058,
+    "charge_usd": 0,
+    "output": {
+      "answer": "189",
+      "citations": [
+        "table_3"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 684,
+      "eval_count": 30,
+      "total_duration": 3180141800,
+      "load_duration": 9035600,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "FIS/2006/page_31.pdf-1",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 2.7367756000003283,
+    "charge_usd": 0,
+    "output": {
+      "answer": "57",
+      "citations": [
+        "table_1"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 344,
+      "eval_count": 29,
+      "total_duration": 2734973900,
+      "load_duration": 11680400,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "NCLH/2018/page_64.pdf-1",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 3.543344600000637,
+    "charge_usd": 0,
+    "output": {
+      "answer": "...",
+      "citations": [
+        "table_1"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 497,
+      "eval_count": 27,
+      "total_duration": 3541264400,
+      "load_duration": 8932900,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "AON/2018/page_87.pdf-2",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 2.927437000000282,
+    "charge_usd": 0,
+    "output": {
+      "answer": "2",
+      "citations": [
+        "table_3"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 482,
+      "eval_count": 28,
+      "total_duration": 2926179100,
+      "load_duration": 8906900,
+      "done_reason": "stop"
+    },
+    "correct": true
+  },
+  {
+    "case": "HOLX/2007/page_126.pdf-2",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 3.2614281000005576,
+    "charge_usd": 0,
+    "output": {
+      "answer": "...",
+      "citations": [
+        "table_1"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 386,
+      "eval_count": 27,
+      "total_duration": 3237955000,
+      "load_duration": 9441500,
+      "done_reason": "stop"
+    },
+    "correct": false
+  },
+  {
+    "case": "GIS/2018/page_110.pdf-1",
+    "model": "qwen3:4b",
+    "provider": "Ollama",
+    "latency_s": 3.422730099999171,
+    "charge_usd": 0,
+    "output": {
+      "answer": "708.1",
+      "citations": [
+        "text_4"
+      ],
+      "abstain": false
+    },
+    "metrics": {
+      "prompt_eval_count": 421,
+      "eval_count": 32,
+      "total_duration": 3421393100,
+      "load_duration": 7447300,
+      "done_reason": "stop"
+    },
+    "correct": true
+  }
+]

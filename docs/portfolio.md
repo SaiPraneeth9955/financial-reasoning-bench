@@ -11,6 +11,14 @@
 
 ## Resume bullets
 
+### Follow-up
+
+- Scaled completion-only Qwen2.5-0.5B LoRA to 600 official FinQA examples and 300 optimizer updates on a 4 GB RTX 3050, selecting the checkpoint on 24 report-disjoint development cases.
+- Froze a 100-question, 84-report held-out evaluation and separated reference-program and oracle-evidence diagnostics from ordinary model inputs.
+- Diagnosed citation mismatches, invalid table references and abstentions in 56 published pilot runs, then implemented table-aware ranking and schema-constrained evidence-linked calculator calls.
+
+### Published pilot
+
 - Fine-tuned Qwen2.5-0.5B-Instruct using PyTorch, Transformers and PEFT LoRA on a 4 GB RTX 3050, updating 540,672 parameters over 24 optimizer steps with 2,890 MiB peak CUDA reservation.
 - Evaluated 56 matched local LLM runs across eight frozen FinQA cases, comparing direct prompting, lexical and hybrid RAG, deterministic tool calls, and bounded agent verification.
 - Built a traceable financial reasoning pipeline combining Nomic embeddings, parameterized read-only SQL, Decimal arithmetic, independent rational verification and source-linked abstention.

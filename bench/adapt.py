@@ -19,6 +19,7 @@ BASE_REVISION = "7ae557604adf67be50417f59c2c2f167def9a775"
 BASE = ROOT / "models" / "qwen05"
 ADAPTER = ROOT / "models" / "adapter"
 LOG = ARTIFACTS / "training.json"
+MANIFEST = ARTIFACTS / "manifest.json"
 SEED = 1729
 MAX_LENGTH = 640
 MAX_GENERATION = 72
@@ -32,10 +33,14 @@ SYSTEM = (
 def features(tokenizer, row: dict, target: bool):
     doc = document(row)
     evidence = bounded(retrieve(doc, k=5), 1400)
-    context = "\n".join(f"[{item.id}] {item.text}" for item in evidence)
-    messages = [{"role": "system", "content": SYSTEM},
-                {"role": "user", "content": f"Question: {doc.question}\nReport:\n{context}"}]
-    prefix = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)
+    while True:
+        context = "\n".join(f"[{item.id}] {item.text}" for item in evidence)
+        messages = [{"role": "system", "content": SYSTEM},
+                    {"role": "user", "content": f"Question: {doc.question}\nReport:\n{context}"}]
+        prefix = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)
+        if len(prefix) <= MAX_LENGTH - MAX_GENERATION or not evidence:
+            break
+        evidence.pop()
     if len(prefix) > MAX_LENGTH - MAX_GENERATION:
         raise ValueError("Prompt exceeded the frozen token budget")
     ids = torch.tensor([prefix], dtype=torch.long)
@@ -70,7 +75,7 @@ def peaks(device: str) -> dict:
 
 
 def train(steps: int, budget: int, preflight_only: bool) -> None:
-    manifest = json.loads((ARTIFACTS / "manifest.json").read_text(encoding="utf8"))
+    manifest = json.loads(MANIFEST.read_text(encoding="utf8"))
     train_rows = selected("train", manifest["selection"]["train"], manifest)
     dev_rows = selected("dev", manifest["selection"]["dev"], manifest)
     accum = 2
@@ -116,7 +121,7 @@ def train(steps: int, budget: int, preflight_only: bool) -> None:
     probe_time = time.perf_counter() - probe_start
     log = {"config": config, "preflight": {"seconds": round(probe_time, 4), "loss": first_probe_loss,
            "tokens": probe[0].shape[1], **peaks(device)}, "steps": [], "checkpoints": []}
-    save(ARTIFACTS / "preflight.json", log)
+    save(LOG.with_name("preflight.json"), log)
     print(json.dumps(log["preflight"]), flush=True)
     projected = probe_time * steps * accum * 1.4
     if preflight_only or projected > budget:
@@ -127,6 +132,7 @@ def train(steps: int, budget: int, preflight_only: bool) -> None:
     start_weights = [value.detach().cpu().clone() for value in weights]
     train_start = time.perf_counter()
     best = float("inf")
+    stale = 0
     for step in range(1, steps + 1):
         model.train()
         losses = []
@@ -140,7 +146,8 @@ def train(steps: int, budget: int, preflight_only: bool) -> None:
         optimizer.step()
         optimizer.zero_grad(set_to_none=True)
         log["steps"].append({"step": step, "loss": sum(losses) / accum, "gradient_norm": gradient})
-        if step in {1, max(1, steps // 2), steps}:
+        interval = max(1, steps // (6 if steps >= 100 else 2))
+        if step == 1 or step % interval == 0 or step == steps:
             model.eval()
             with torch.inference_mode():
                 losses = [loss(features(tokenizer, row, True)).item() for row in dev_rows]
@@ -150,10 +157,16 @@ def train(steps: int, budget: int, preflight_only: bool) -> None:
                 best = dev_loss
                 log["selected_step"] = step
                 model.save_pretrained(ADAPTER, safe_serialization=True)
+                stale = 0
+            else:
+                stale += 1
         log.update(peaks(device), training_seconds=round(time.perf_counter() - train_start, 3),
                    wall_seconds=round(time.perf_counter() - start, 3))
         save(LOG, log)
         print(json.dumps(log["steps"][-1]), flush=True)
+        if stale >= 3:
+            log["stop"] = "development_early_stopping"
+            break
         if time.perf_counter() - train_start > budget:
             log["stop"] = "wall_time_budget"
             break
@@ -163,10 +176,10 @@ def train(steps: int, budget: int, preflight_only: bool) -> None:
     save(LOG, log)
 
 
-def compare() -> None:
+def compare(*, variants=("base", "lora"), output=None) -> None:
     from bench.evaluate import score_adapted, summarize
 
-    manifest = json.loads((ARTIFACTS / "manifest.json").read_text(encoding="utf8"))
+    manifest = json.loads(MANIFEST.read_text(encoding="utf8"))
     rows = selected("test", manifest["selection"]["test"], manifest)
     tokenizer, model, device, _ = load()
     log = json.loads(LOG.read_text(encoding="utf8"))
@@ -179,7 +192,7 @@ def compare() -> None:
     for row in rows:
         ids, evidence = features(tokenizer, row, False)
         ids = ids.to(device)
-        for variant in ("base", "lora"):
+        for variant in variants:
             if device == "cuda":
                 torch.cuda.reset_peak_memory_stats()
             start = time.perf_counter()
@@ -197,7 +210,7 @@ def compare() -> None:
                             latency_s=round(elapsed, 4), input_tokens=ids.shape[1],
                             output_tokens=len(completion), model_calls=1, **peaks(device))
                 results.append(item)
-            save(ARTIFACTS / "adaptation.json", {"results": results, "summary": summarize(results)})
+            save(output or LOG.with_name("adaptation.json"), {"results": results, "summary": summarize(results)})
 
 
 if __name__ == "__main__":

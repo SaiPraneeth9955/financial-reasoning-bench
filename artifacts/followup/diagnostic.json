@@ -1,0 +1,1275 @@
+[
+  {
+    "case": "GPN/2014/page_92.pdf-2",
+    "oracle_reference_program": {
+      "answer": "365.4315999",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "cell_1_1",
+                  "cell_2_1"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "cell_3_1"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 797,
+            "eval_count": 84,
+            "total_duration": 2908241500,
+            "load_duration": 7062200,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "#0",
+            "cell_3_1"
+          ],
+          "status": "ok",
+          "output": "0.26264963%",
+          "unit": "ratio"
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      }
+    ]
+  },
+  {
+    "case": "DRE/2005/page_30.pdf-1",
+    "oracle_reference_program": {
+      "answer": "1.71875",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_1@2004",
+            "text_1@2003"
+          ],
+          "status": "ok",
+          "output": "0.04992511%",
+          "unit": "ratio"
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "table_2"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 476,
+            "eval_count": 51,
+            "total_duration": 2002603300,
+            "load_duration": 7997700,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "table_2"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 476,
+            "eval_count": 51,
+            "total_duration": 1895579000,
+            "load_duration": 7373300,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "10202 / 15752 = 64.78%",
+            "citations": [
+              "table_4"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 516,
+            "eval_count": 51,
+            "total_duration": 2303085300,
+            "load_duration": 5932100,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      }
+    ]
+  },
+  {
+    "case": "MRO/2004/page_46.pdf-3",
+    "oracle_reference_program": {
+      "answer": "1723732.78",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "multiply",
+                "args": [
+                  "cell_5_1",
+                  "cell_5_2"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "cell_5_2"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 724,
+            "eval_count": 84,
+            "total_duration": 3462679500,
+            "load_duration": 6301100,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Incompatible division units"
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 656,
+            "eval_count": 45,
+            "total_duration": 1840113700,
+            "load_duration": 6357400,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 656,
+            "eval_count": 45,
+            "total_duration": 1651196400,
+            "load_duration": 7042100,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "45686 * 37.73",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 688,
+            "eval_count": 44,
+            "total_duration": 1848751900,
+            "load_duration": 6411700,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "45686 * 37.73",
+            "citations": [
+              "table_5"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 651,
+            "eval_count": 44,
+            "total_duration": 1676948300,
+            "load_duration": 7871000,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      }
+    ]
+  },
+  {
+    "case": "D/2002/page_87.pdf-3",
+    "oracle_reference_program": {
+      "answer": "0.12",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": true,
+        "termination": "answered",
+        "final_event": {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": true,
+        "termination": "answered",
+        "final_event": {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": true,
+        "termination": "answered",
+        "final_event": {
+          "role": "verifier",
+          "action": "fraction_replay",
+          "status": "ok"
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 0.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Invalid string or operation"
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Invalid string or operation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": true,
+        "termination": "answered",
+        "final_event": {
+          "role": "executor",
+          "action": "percent_change",
+          "input": [
+            "text_23@84",
+            "text_23@75"
+          ],
+          "status": "ok",
+          "output": "12%",
+          "unit": "ratio"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unsupported or missing financial number"
+        }
+      }
+    ]
+  },
+  {
+    "case": "ALXN/2016/page_153.pdf-1",
+    "oracle_reference_program": {
+      "answer": "3081",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_19",
+              "text_29",
+              "text_16",
+              "text_15"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 462,
+            "eval_count": 67,
+            "total_duration": 8027979900,
+            "load_duration": 5282989100,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_19",
+              "text_29",
+              "text_16",
+              "text_15"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 462,
+            "eval_count": 67,
+            "total_duration": 2347171100,
+            "load_duration": 7925300,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 0.6,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Unterminated string starting at: line 8 column 3 (char 934)"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "text_16",
+                  "text_15"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "#1"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 530,
+            "eval_count": 83,
+            "total_duration": 3073462600,
+            "load_duration": 8440400,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_16",
+                  "text_15"
+                ]
+              },
+              {
+                "operation": "percent_change",
+                "args": [
+                  "#0",
+                  "text_29"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 538,
+            "eval_count": 82,
+            "total_duration": 3098797200,
+            "load_duration": 6339300,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 0.4,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      }
+    ]
+  },
+  {
+    "case": "PPG/2008/page_52.pdf-1",
+    "oracle_reference_program": {
+      "answer": "120",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "text_0",
+              "text_2",
+              "text_4",
+              "text_7",
+              "text_3",
+              "text_19"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 454,
+            "eval_count": 82,
+            "total_duration": 2983494800,
+            "load_duration": 6579900,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "answered",
+        "final_event": {
+          "role": "analyst",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "answer": "99",
+            "citations": [
+              "text_1"
+            ],
+            "abstain": false
+          },
+          "metrics": {
+            "prompt_eval_count": 449,
+            "eval_count": 34,
+            "total_duration": 1324852800,
+            "load_duration": 7265400,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_1",
+                  "text_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "text_4",
+                  "text_4"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 522,
+            "eval_count": 79,
+            "total_duration": 2800561600,
+            "load_duration": 7346700,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "add",
+                "args": [
+                  "text_1",
+                  "text_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "text_4",
+                  "text_4"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 543,
+            "eval_count": 79,
+            "total_duration": 3131991800,
+            "load_duration": 7841300,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "text_1",
+              "text_0",
+              "text_2",
+              "text_4",
+              "text_7",
+              "text_3",
+              "text_19"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 454,
+            "eval_count": 82,
+            "total_duration": 2927245500,
+            "load_duration": 7083500,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 0.3333333333333333,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      }
+    ]
+  },
+  {
+    "case": "PNC/2012/page_65.pdf-4",
+    "oracle_reference_program": {
+      "answer": "61545",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_4",
+                  "cell_1_3"
+                ]
+              },
+              {
+                "operation": "add",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_4"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_2",
+                  "cell_1_1"
+                ]
+              },
+              {
+                "operation": "subtract",
+                "args": [
+                  "cell_1_4",
+                  "cell_1_3"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 789,
+            "eval_count": 189,
+            "total_duration": 6356698800,
+            "load_duration": 6297700,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "executor",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "steps": [
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_1",
+                  "cell_1_2",
+                  "cell_1_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_2",
+                  "cell_3_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_2",
+                  "cell_2_4"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_3",
+                  "cell_3_1",
+                  "cell_3_3"
+                ]
+              },
+              {
+                "operation": "table_average",
+                "args": [
+                  "table_2",
+                  "cell_2_1",
+                  "cell_2_3"
+                ]
+              }
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 796,
+            "eval_count": 239,
+            "total_duration": 8506865400,
+            "load_duration": 6029100,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Operand absent from supplied evidence or previous results"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      }
+    ]
+  },
+  {
+    "case": "GS/2018/page_69.pdf-4",
+    "oracle_reference_program": {
+      "answer": "674",
+      "correct": true
+    },
+    "observations": [
+      {
+        "condition": "rag-no-tools",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      },
+      {
+        "condition": "hybrid",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      },
+      {
+        "condition": "agent-no-verify",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 578,
+            "eval_count": 45,
+            "total_duration": 1963342400,
+            "load_duration": 7872700,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "agent",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "insufficient_evidence",
+        "final_event": {
+          "role": "planner",
+          "action": "model",
+          "status": "ok",
+          "output": {
+            "task": "Identify data sources and describe the operation in one sentence.",
+            "citations": [
+              "table_1"
+            ],
+            "abstain": true
+          },
+          "metrics": {
+            "prompt_eval_count": 578,
+            "eval_count": 45,
+            "total_duration": 1719065900,
+            "load_duration": 7876500,
+            "done_reason": "stop"
+          }
+        }
+      },
+      {
+        "condition": "direct",
+        "model": "qwen3:4b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Missing or fabricated citation"
+        }
+      },
+      {
+        "condition": "grounded",
+        "model": "qwen2.5-coder:3b",
+        "recall": 1.0,
+        "correct": false,
+        "termination": "rejected",
+        "final_event": {
+          "role": "controller",
+          "action": "abstain",
+          "status": "failed",
+          "error": "Table operation needs one available row ID"
+        }
+      }
+    ]
+  }
+]

@@ -8,8 +8,9 @@ const install = process.env.FRB_BROWSER_TOOLING;
 const require = install ? createRequire(resolve(install, "package.json")) : createRequire(import.meta.url);
 const {chromium} = require("playwright");
 const {AxeBuilder} = require("@axe-core/playwright");
-const screenshots = resolve("artifacts/screenshots");
-const demos = resolve("artifacts/demo");
+const artifacts = resolve(process.env.FRB_ARTIFACT_DIR || "artifacts");
+const screenshots = resolve(artifacts, "screenshots");
+const demos = resolve(process.env.FRB_DEMO_DIR || "artifacts/demo");
 await mkdir(screenshots, {recursive: true});
 await mkdir(demos, {recursive: true});
 const browser = await chromium.launch({headless: true});
@@ -75,7 +76,7 @@ try {
       assets: performance.getEntriesByType("resource").filter(item => new URL(item.name).pathname.startsWith("/assets/"))
         .map(item => ({path: new URL(item.name).pathname, transferBytes: item.transferSize}))};
   });
-  await writeFile(resolve("artifacts/browser.json"), JSON.stringify({browser: browser.version(), audits,
+  await writeFile(resolve(artifacts, "browser.json"), JSON.stringify({browser: browser.version(), audits,
     desktop: {width: 1440, height: 960}, mobile: {width: 390, height: 844}, errors: problems, navigation}, null, 2));
   console.log(JSON.stringify({audits, navigation}));
 } finally {

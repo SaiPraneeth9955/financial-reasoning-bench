@@ -2,6 +2,8 @@
 
 Financial LLM and multi-agent evaluation workbench for questions over financial report tables and prose. The project runs inference, retrieval, calculation and LoRA training on a single laptop. It records all attempts, including incorrect answers and abstentions.
 
+The [follow-up protocol](docs/followup.md) freezes 100 fresh official FinQA questions and expands the LoRA training pool to 600 examples. The [follow-up results](docs/followup-results.md) are reported separately from the published pilot.
+
 On eight frozen FinQA questions, Qwen3 4B scored **0/8 direct**, **0/8 with calculator-free RAG**, and **1/8** in each of four tool-enabled conditions. The Qwen2.5-0.5B LoRA adapter scored **1/8**, compared with **0/8** for its base model on the same program-generation questions. These are small-pilot results. [Full results and denominators](docs/results.md)
 
 ## Workbench

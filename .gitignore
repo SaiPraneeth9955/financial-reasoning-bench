@@ -13,6 +13,8 @@ __pycache__/
 /artifacts/live/
 /artifacts/raw/
 /artifacts/demo/
+/artifacts/followup/evaluation.json
+/artifacts/followup/pilot-adapter.json
 /site/node_modules/
 /site/dist/
 /build/

@@ -1,0 +1,52 @@
+{
+  "browser": "161.0.8219.4",
+  "audits": {
+    "review-desktop": {
+      "passes": 45,
+      "violations": []
+    },
+    "experiments-desktop": {
+      "passes": 40,
+      "violations": []
+    },
+    "adaptation-desktop": {
+      "passes": 40,
+      "violations": []
+    },
+    "dataset-desktop": {
+      "passes": 39,
+      "violations": []
+    },
+    "review-mobile": {
+      "passes": 45,
+      "violations": []
+    },
+    "experiments-mobile": {
+      "passes": 41,
+      "violations": []
+    }
+  },
+  "desktop": {
+    "width": 1440,
+    "height": 960
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "errors": [],
+  "navigation": {
+    "domContentLoadedMs": 61.5,
+    "loadMs": 63.09999999962747,
+    "assets": [
+      {
+        "path": "/assets/style.css",
+        "transferBytes": 7277
+      },
+      {
+        "path": "/assets/app.js",
+        "transferBytes": 20104
+      }
+    ]
+  }
+}

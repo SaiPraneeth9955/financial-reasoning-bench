@@ -164,7 +164,7 @@ def resolve(token: str, cells: dict, items: dict[str, Evidence], values: list) -
         value = values[int(token[1:])]
         if isinstance(value, Quantity):
             return value, None
-    if token in {"const_1", "const_100", "const_1000"}:
+    if token in {"const_0", "const_1", "const_100", "const_1000"}:
         return Quantity(Decimal(token[6:])), None
     source, separator, literal = token.partition("@")
     if separator and source.startswith("text_") and source in items:
@@ -236,7 +236,7 @@ def verify(checks: list) -> None:
             raise ValueError("Independent arithmetic replay mismatch")
 
 
-def run_case(doc: Document, model: str, condition: str, provider: Provider | None = None) -> dict:
+def run_case(doc: Document, model: str, condition: str, provider: Provider | None = None, *, rank=retrieve) -> dict:
     retrieval, tools, planner, verifier = CONDITIONS[condition]
     provider = provider or Ollama()
     run = Run(doc.id, model, condition)
@@ -261,7 +261,7 @@ def run_case(doc: Document, model: str, condition: str, provider: Provider | Non
         return result
 
     try:
-        items = bounded(retrieve(doc, retrieval, provider.embed), CONTEXT)
+        items = bounded(rank(doc, retrieval, provider.embed), CONTEXT)
         allowed = {item.id for item in items}
         run.retrieved = [item.id for item in items]
         run.trace.append({"role": "retriever", "action": retrieval, "output": run.retrieved, "status": "ok"})
